@@ -1,2 +1,2 @@
-# CS61-Final-Project
-## Database Systems (Carter Kruse)
+CS61-Final-Project
+Database Systems (Carter Kruse)
