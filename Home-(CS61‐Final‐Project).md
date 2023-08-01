@@ -1,1 +1,0 @@
-Database Systems (Carter Kruse)
