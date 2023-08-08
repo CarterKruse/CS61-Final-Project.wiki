@@ -39,6 +39,23 @@ The following specifications are met:
     - The previous market value of a player is removed, as it contains information that is outdated.
     - ABW and ABL (aerial battles won/lost) are difficult to quantify, thus, the validity of the data is questionable.
 
+**1st Normal Form**
+- The values in each column of the table are atomic (no multi-valued attributes allowed).
+- Each table has a primary key, which is a minimal set of attributes which can uniquely identify a record.
+- There are no repeating groups, as two columns do not store similar information in the same table.
+
+**2nd Normal Form**
+- Subsets of data that apply to multiple rows of a table are removed and placed in separate tables.
+- Relationships are created between these tables and their predecessors through the use of foreign keys.
+- This removes partial dependencies.
+
+**3rd Normal Form**
+- Every non-prime attribute of a given relation/table is non-transitively dependent on every superkey.
+- Columns that are not dependent on the primary key are removed.
+- This removes transitive dependencies.
+
+The ERD established for this database satisfies '3rd Normal Form' as it satisfies atomicity, contains primary keys for each relation/table, and there are no partial or transitive dependencies. This promotes data integrity and optimization.
+
 ---
 
 #### Task 2: Database Build Plan
