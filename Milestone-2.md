@@ -76,7 +76,7 @@ _The aim is to show that the database build plan demonstrates appropriate and th
 
 The plan of how the database will be built (provided using descriptive methods) is as follows.
 
-**Creation Of Schema/Tables**
+**Creation Of Schema**
 
 The database schema will be created using the 'reverse engineer feature' of MySQL Workbench, using the provided entity relationship diagram. Alternatively, the database schema may be manually created, using the appropriate SQL commands to create tables that match the ERD. (`CREATE DATABASE premier_league`)
 
@@ -93,3 +93,25 @@ To import the data, select the newly created database schema (`premier_league`) 
 After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned the conventions used in the entity relationship diagram.
 
 **Creation Of Tables**
+
+The following steps will be taken to create the relevant tables. For reference, the table `premier_league_data` refers to that produced by `final_premier_league_data.csv`.
+
+1) `CREATE` the `player_info` table that `SELECTS` the distinct player first/last name, year of birth, and nationality `FROM` the `premier_league_data` table.
+    - `SET` an auto-increment integer `player_id` as the primary key of this table.
+2) `CREATE` the `season` table that `SELECTS` the distinct season `FROM` the `premier_league_data` table.
+    - `SET` an auto-increment integer `season_id` as the primary key of this table.
+3) `CREATE` the `player_season` table that `SELECTS` the distinct player and season `FROM` the `premier_league_data` table.
+    - `SET` an auto-increment integer `player_season_id` as the primary key of this table.
+    - `SET` `player_id` and `season_id` as foreign keys.
+4) `CREATE` the `team_info` table that `SELECTS` the squad, position, and market value `FROM` the `premier_league_data` table, according to the `player_season_id`.
+    - `SET` the integer `player_season_id` as the primary and foreign key of this table.
+5) `CREATE` the `general_stats` table that `SELECTS` the app (appearances), minutes, sub_on, and sub_off (substitutions) `FROM` the `premier_league_data` table, according to the `player_season_id`.
+    - `SET` the integer `player_season_id` as the primary and foreign key of this table.
+6) `CREATE` the `offensive_stats` table that `SELECTS` the goals, passes, assists, shots, sot (shots on target), hit_post, head_goal, pk_scored, fk_goal (free kicks), thr_ball (through balls), misses, corners, and crosses `FROM` the `premier_league_data` table, according to the `player_season_id`.
+    - `SET` the integer `player_season_id` as the primary and foreign key of this table.
+7) `CREATE` the `defensive_stats` table that `SELECTS` the head_clear, blocks, interceptions, last man (saves), tackles, elg (errors leading to goal), own_goal, and clears (clearances) `FROM` the `premier_league_data` table, according to the `player_season_id`.
+    - `SET` the integer `player_season_id` as the primary and foreign key of this table.
+8) `CREATE` the `foul_stats` table that `SELECTS` the yellow, red, offsides, and fouls `FROM` the `premier_league_data` table, according to the `player_season_id`.
+    - `SET` the integer `player_season_id` as the primary and foreign key of this table.
+
+Following this, we will `DELETE` any tables that are no longer relevant to be used in the database, namely the master `premier_league_data` table.
