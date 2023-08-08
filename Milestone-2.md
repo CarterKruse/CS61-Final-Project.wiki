@@ -10,6 +10,9 @@ Document your ERD on your project site with an embedded image/screenshot on the 
 #### Task 2: Database Build Plan
 Using pseudo-code or other descriptive methods, develop a plan of how you will build your database, including, but not limited to:
 - Creation Of Schema/Tables
-- Data Input Methods (Pre-Import Manipulation/Transformation, Import Processes, Post-Import Manipulation/Transformation)
+- Data Input Methods
+    - Pre-Import Manipulation/Transformation
+    - Import Processes
+    - Post-Import Manipulation/Transformation
 
 On the project site, create a page/section that documents the database build plan.
