@@ -39,6 +39,8 @@ The following specifications are met:
     - The previous market value of a player is removed, as it contains information that is outdated.
     - ABW and ABL (aerial battles won/lost) are difficult to quantify, thus, the validity of the data is questionable.
 
+---
+
 **1st Normal Form**
 - The values in each column of the table are atomic (no multi-valued attributes allowed).
 - Each table has a primary key, which is a minimal set of attributes which can uniquely identify a record.
@@ -71,3 +73,23 @@ On the project site, create a page/section that documents the database build pla
 ---
 
 _The aim is to show that the database build plan demonstrates appropriate and thorough detail for an optimized implementation. In this sense, the build plan meets the specified requirements (by providing a correct approach for the database implementation), while highlighting a further level of complexity/understanding._
+
+The plan of how the database will be built (provided using descriptive methods) is as follows.
+
+**Creation Of Schema/Tables**
+
+The database schema will be created using the 'reverse engineer feature' of MySQL Workbench, using the provided entity relationship diagram. Alternatively, the database schema may be manually created, using the appropriate SQL commands to create tables that match the ERD. (`CREATE DATABASE premier_league`)
+
+**Pre-Import Manipulation/Transformation**
+
+Fortunately, the CSV file does not need to be modified prior to importing the data set into MySQL Workbench. This means that any manipulation/transformation to the original data set may be accomplished following the import.
+
+**Import Processes**
+
+To import the data, select the newly created database schema (`premier_league`) and use the "Table Data Import Wizard" to import the CSV file (`final_premier_league_data.csv`).
+
+**Post-Import Manipulation/Transformation**
+
+After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned the conventions used in the entity relationship diagram.
+
+**Creation Of Tables**
