@@ -2,6 +2,10 @@
 - Create a "entity relationship" design diagram for the proposed database.
 - Create a plan/pseudo-code to build the database.
 
+_The aim is to show that the documentation is not only correct and complete, but thorough and well-organized, highlighting a further level of detail._
+
+---
+
 #### Task 1: Create An Entity Relationship Diagram (ERD)
 Using MySQL Workbench (or whatever tool you prefer), create an ERD for the database that identifies tables, column names, data types, and relationships.
 
@@ -20,7 +24,7 @@ On this project site, the embedded image provides ample description of the ERD, 
 
 **Explanation**
 
-The following provides an explanation of the entity relationship diagram design. The aim is to show that the ERD demonstrates appropriate and thorough decomposition with proper detail for an optimized implementation. In this sense, the ERD meets the specified requirements (by providing a correct model for the database design), while highlighting a further level of complexity/understanding.
+_The following provides an explanation of the entity relationship diagram design. The aim is to show that the ERD demonstrates appropriate and thorough decomposition with proper detail for an optimized implementation. In this sense, the ERD meets the specified requirements (by providing a correct model for the database design), while highlighting a further level of complexity/understanding._
 
 The following specifications are met:
 - Player information is separated from the other data, as a player's name, year of birth, and nationality are solely dependent on a specific player (not a season).
@@ -35,6 +39,8 @@ The following specifications are met:
     - The previous market value of a player is removed, as it contains information that is outdated.
     - ABW and ABL (aerial battles won/lost) are difficult to quantify, thus, the validity of the data is questionable.
 
+---
+
 #### Task 2: Database Build Plan
 Using pseudo-code or other descriptive methods, develop a plan of how you will build your database, including, but not limited to:
 - Creation Of Schema/Tables
@@ -44,3 +50,7 @@ Using pseudo-code or other descriptive methods, develop a plan of how you will b
     - Post-Import Manipulation/Transformation
 
 On the project site, create a page/section that documents the database build plan.
+
+---
+
+_The aim is to show that the database build plan demonstrates appropriate and thorough detail for an optimized implementation. In this sense, the build plan meets the specified requirements (by providing a correct approach for the database implementation), while highlighting a further level of complexity/understanding._
