@@ -7,6 +7,34 @@ Using MySQL Workbench (or whatever tool you prefer), create an ERD for the datab
 
 Document your ERD on your project site with an embedded image/screenshot on the page and include a link to an '.mwb' (or similar) file.
 
+---
+
+Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To create an entity relationship diagram, MySQL Workbench is used. The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
+
+**Entity Relationship Diagram**
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
+</p>
+
+On this project site, the embedded image provides ample description of the ERD, though the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.mwb) provides direct access to the '.mwb' file, which may be loaded into MySQL Workbench.
+
+**Explanation**
+
+The following provides an explanation of the entity relationship diagram design. The aim is to show that the ERD demonstrates appropriate and thorough decomposition with proper detail for an optimized implementation. In this sense, the ERD meets the specified requirements (by providing a correct model for the database design), while highlighting a further level of complexity/understanding.
+
+The following specifications are met:
+- Player information is separated from the other data, as a player's name, year of birth, and nationality are solely dependent on a specific player (not a season).
+    - The player name is broken down into first and last name to ensure atomicity.
+- Season information is encoded as a singular table, to ensure data integrity.
+- Player and season information are encoded in a singular table that condenses a composite primary key to a simple primary key.
+   - A player's age (during the season) is a derived attribute (from year of birth), and thus is not included in the database, to eliminate redundancy.
+- Team information contains the data relating to a player's squad, position, and market value for a given season. This is because these attributes may change for a given player, depending on the season.
+- Statistical information is presented by category: general, offensive, defensive, and foul.
+    - This information is solely dependent on the primary key encoding a player/season ID.
+- There are a few removed attributes, as they are not relevant to our analysis.
+    - The previous market value of a player is removed, as it contains information that is outdated.
+    - ABW and ABL (aerial battles won/lost) are difficult to quantify, thus, the validity of the data is questionable.
+
 #### Task 2: Database Build Plan
 Using pseudo-code or other descriptive methods, develop a plan of how you will build your database, including, but not limited to:
 - Creation Of Schema/Tables
