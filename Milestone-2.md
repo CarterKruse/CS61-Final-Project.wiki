@@ -114,4 +114,4 @@ The following steps will be taken to create the relevant tables. For reference, 
 8) `CREATE` the `foul_stats` table that `SELECTS` the yellow, red, offsides, and fouls `FROM` the `premier_league_data` table, according to the `player_season_id`.
     - `SET` the integer `player_season_id` as the primary and foreign key of this table.
 
-Following this, we will `DELETE` any tables that are no longer relevant to be used in the database, namely the master `premier_league_data` table.
+Following this, we will `DELETE` any tables that are no longer relevant to be used in the database, namely the master `premier_league_data` table. `NULL` values are permitted in the relations/tables, except in the case where the attribute is a primary key, or referenced foreign key.
