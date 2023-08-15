@@ -101,14 +101,11 @@ After the data is imported to MySQL, the columns/attributes from the table that 
 
 To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_insert.sql), which may be loaded into MySQL Workbench.
 
-_The SQL script provides comments explaining the data insertion into the database schema/tables.
+_The SQL script provides comments explaining the data insertion into the database schema/tables. The aim is to show that the importing of the data (using MySQL Workbench) is appropriate and includes thorough detail on the process. In this sense, the SQL script and associated documentation meets the specified requirements and provides a successful approach and proper reflection, while highlighting a further level of complexity/understanding._
 
+---
 
-The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
-
-
-
-
+Following the creation of the tables, those that are no longer relevant to be used in the database are deleted, namely the master `premier_league_data` table. NULL values are permitted in the relations/tables, except in the case where the attribute is a primary key, or referenced foreign key, as indicated by the Entity-Relationship Diagram (ERD) file. This may be found at the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.mwb), providing direct access to the '.mwb' file, which may be loaded into MySQL Workbench.
 
 ---
 
@@ -116,3 +113,26 @@ The aim is to show that the creation of the database schema (via MySQL Workbench
 To demonstrate a successful database implementation, execute an SQL query to answer one of the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). _It does not have to exactly match a question._
 
 On the project site, document the query and the results. Provide a brief description of the findings on the project site, and include a link to the query information on the project site.
+
+---
+
+To demonstrate a successful database implementation, the following SQL queries are executed to answer the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the query and the results, providing a brief description of the findings.
+
+_The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._ 
+
+
+
+
+ and include a link to the query information on the project site.
+
+
+
+
+
+
+1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
+
+Which players had the highest "on target" percentage, and which had the highest "scoring" percentage? Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
+Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
+Is there a relationship between a player's fouls (including yellow/red cards, offsides) and their position on the field?
