@@ -124,11 +124,14 @@ _The aim is to develop queries that demonstrate complexity and include thorough 
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
+The following demonstrates that players that are more successful, as determined by the number of goals and assists in a given season, tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons.
+
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_1.png" alt="query 1" width="500px"/>
 </p>
 
 2A) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2a.png" alt="query 2a" width="500px"/>
