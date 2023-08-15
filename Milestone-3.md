@@ -57,7 +57,7 @@ Include a link to the database implementation details on the project site.
 To implement the data from the data set into the database, various steps are required, most of which involve MySQL Workbench.
 
 **Pre-Import Manipulation/Transformation**
-Initially, the data set does not _appear_ to require modification prior to importing the data set into MySQL Workbench, though this is not the case. There is a slight error in the Kaggle file provided [here](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that records the season for a given player incorrectly. To correct this, the CSV file may be modified using Excel, highlighted as follows.
+Initially, the data set does not _appear_ to require modification prior to importing the data set into MySQL Workbench, though this is not the case. There is a slight error in the Kaggle file provided [here](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that records the season for a given player incorrectly. To correct this, the CSV file may be modified using Excel, highlighted as follows. (This represents a data change that has to be made to address issues.)
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_error.png" alt="excel error" width="700px"/>
@@ -78,33 +78,30 @@ Following this, any manipulation/transformation to the original data set may be 
 To import the data, the newly created database schema (`premier_league`) may be selected, and the "Table Data Import Wizard" is used to import the JSON file (`premier_league_data.json`). Initially, the path of the JSON file must be selected, as follows.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_path.png" alt="json path" width="700px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_path.png" alt="json path" width="500px"/>
 </p>
 
 Following this, the option to 'create a new table' is automatically selected, with the appropriate name `premier_league_data'. This serves as the destination of the "Table Data Import Wizard". Check the box that indicates dropping the table if it already exists, to ensure that we do not create duplicate tables.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_table.png" alt="json table" width="700px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_table.png" alt="json table" width="500px"/>
 </p>
 
 Finally, the import settings configuration allows for modification of the data set prior to import. This provides a preview of the data set, and automatically detects that the data is in JSON formatting. Adjust the appropriate columns to be integers, rather than text, as demonstrated.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_import_settings.png" alt="json import settings" width="700px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_import_settings.png" alt="json import settings" width="500px"/>
 </p>
 
 **Post-Import Manipulation/Transformation**
 
+After the data is imported to MySQL, the columns/attributes from the table that are not relevant are deleted, and columns are renamed so they are aligned to the conventions used in the entity relationship diagram. This is accomplished primarily via inserting the data into the various tables, which is explained in the following section.
+
+**Creation Of Tables**
+
+To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). The SQL file is provided
 
 
-
-After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned the conventions used in the entity relationship diagram.
-
-- Description Of The Import Method
-- Import Code (If Relevant)
-
-    - Did you decompose data after import?
-    - What, if any, data changes did you have to make to address any issues?
 
 
 ---
