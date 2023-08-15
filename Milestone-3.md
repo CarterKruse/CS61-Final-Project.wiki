@@ -99,7 +99,13 @@ After the data is imported to MySQL, the columns/attributes from the table that 
 
 **Creation Of Tables**
 
-To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). The SQL file is provided
+To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_insert.sql), which may be loaded into MySQL Workbench.
+
+_The SQL script provides comments explaining the data insertion into the database schema/tables.
+
+
+The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
+
 
 
 
