@@ -124,7 +124,7 @@ _The aim is to develop queries that demonstrate complexity and include thorough 
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
-The following demonstrates that players that are more successful, as determined by the number of goals and assists in a given season, tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons.
+The following demonstrates that players that are more successful, as determined by the number of goals and assists in a given season, tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we exclude defenders, as they do not tend to score/assist many goals.
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_1.png" alt="query 1" width="500px"/>
@@ -132,6 +132,7 @@ The following demonstrates that players that are more successful, as determined 
 
 2A) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
+The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%.
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2a.png" alt="query 2a" width="500px"/>
@@ -139,11 +140,15 @@ The following demonstrates that players that are more successful, as determined 
 
 2B) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
+The following demonstrates that the teams with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. Given that we are using aggregate results (across a team for a given season), the impact of outliers is much less significant than in the previous query.
+
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2b.png" alt="query 2b" width="500px"/>
 </p>
 
 3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
+
+The following demonstrates that teams tend to score more often on corners than on free kicks or penalty kicks, at least according to the data. The results show the teams that tend to be consistently successful on set pieces across seasons. In this query, we use aggregate results (across a team for a given season) to provide a more general overview.
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_3.png" alt="query 3" width="500px"/>
@@ -151,11 +156,15 @@ The following demonstrates that players that are more successful, as determined 
 
 4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
 
+The following demonstrates that players between the age of 22 and 27 tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we calculate the age of a player (a derived attribute) from the given season and a player's birth year.
+
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_4.png" alt="query 4" width="500px"/>
 </p>
 
 5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
+
+The following demonstrates that players who have a lot of fouls tend to be in forward or midfield positions on the field. The results show the players that consistently foul more often, and it is particularly interesting to highlight the positive correlation between the number of yellow/red cards a player receives and the number of fouls they have.
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_5.png" alt="query 5" width="500px"/>
