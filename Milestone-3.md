@@ -19,7 +19,7 @@ Recall that the data set is a CSV file of Premier League soccer player statistic
 The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
 
 **Entity Relationship Diagram**
-<p align="center">
+<p align="center" display="flex">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
 </p>
 
