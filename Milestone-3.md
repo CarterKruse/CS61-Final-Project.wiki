@@ -125,21 +125,21 @@ _The aim is to develop queries that demonstrate complexity and include thorough 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
 **SQL Query**
-`SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
-	squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
-    goals AS `Goals`, assists AS `Assists`, goals + assists AS `Combined`
-FROM player_season
-	JOIN player_info
-		USING (player_id)
-	JOIN season
-		USING (season_id)
-	JOIN team_info
-		USING (player_season_id)
-	JOIN offensive_stats
-		USING (player_season_id)
-WHERE position != "DF"
-ORDER BY market_value DESC
-LIMIT 20;`
+> SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+> 	squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
+>     goals AS `Goals`, assists AS `Assists`, goals + assists AS `Combined`
+> FROM player_season
+> 	JOIN player_info
+> 		USING (player_id)
+> 	JOIN season
+> 		USING (season_id)
+> 	JOIN team_info
+> 		USING (player_season_id)
+> 	JOIN offensive_stats
+> 		USING (player_season_id)
+> WHERE position != "DF"
+> ORDER BY market_value DESC
+> LIMIT 20;
 
 **Results**
 
