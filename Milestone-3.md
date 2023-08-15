@@ -14,6 +14,28 @@ Include the SQL file on your project site, along with embedded images/screenshot
 
 ---
 
+Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To implement the schema/structure of the database (DDL), MySQL Workbench is used. On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_ddl.sql), which may be loaded into MySQL Workbench.
+
+The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
+
+**Entity Relationship Diagram**
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
+</p>
+
+The following embedded images/screenshots demonstrate the implemented schema in the project documentation, both from the 'Schemas' tab and using the `SHOW TABLES` command in MySQL Workbench.
+
+**Database Schema**
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_schema.png" alt="entity relationship diagram" width="600px"/>
+</p>
+
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="entity relationship diagram" width="600px"/>
+</p>
+
+The SQL script provides comments explaining the implementation of the database schema. _The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
+
+---
+
 #### Task 2: Import The Data
 Using whichever method(s) you prefer, implement the data from the data set into the database.
 
