@@ -19,14 +19,14 @@ Recall that the data set is a CSV file of Premier League soccer player statistic
 The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
 
 **Entity Relationship Diagram**
-<p align="center" display="flex">
+<p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
 </p>
 
 The following embedded images/screenshots demonstrate the implemented schema in the project documentation, both from the 'Schemas' tab and using the `SHOW TABLES` command in MySQL Workbench.
 
 **Database Schema**
-<p align="center">
+<p align="center" display="flex">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_schema.png" alt="schema information" width="500px"/> <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="300px"/>
 </p>
 
