@@ -26,7 +26,7 @@ The following is an image of the ERD for the database that identifies tables, co
 The following embedded images/screenshots demonstrate the implemented schema in the project documentation, both from the 'Schemas' tab and using the `SHOW TABLES` command in MySQL Workbench.
 
 **Database Schema**
-<p align="center", display="flex">
+<p align="center" vertical-align="middle">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_schema.png" alt="schema information" width="500px"/> <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="300px"/>
 </p>
 
