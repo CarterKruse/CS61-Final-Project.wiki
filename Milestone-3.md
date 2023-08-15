@@ -124,30 +124,36 @@ _The aim is to develop queries that demonstrate complexity and include thorough 
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
-**SQL Query**
-> SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
-> 	squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
->     goals AS `Goals`, assists AS `Assists`, goals + assists AS `Combined`
-> FROM player_season
-> 	JOIN player_info
-> 		USING (player_id)
-> 	JOIN season
-> 		USING (season_id)
-> 	JOIN team_info
-> 		USING (player_season_id)
-> 	JOIN offensive_stats
-> 		USING (player_season_id)
-> WHERE position != "DF"
-> ORDER BY market_value DESC
-> LIMIT 20;
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_1.png" alt="query 1" width="500px"/>
+</p>
 
-**Results**
+2A) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2a.png" alt="query 2a" width="500px"/>
+</p>
 
-2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage? Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+2B) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2b.png" alt="query 2b" width="500px"/>
+</p>
 
 3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
 
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_3.png" alt="query 3" width="500px"/>
+</p>
+
 4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
 
-5) Is there a relationship between a player's fouls (including yellow/red cards, offsides) and their position on the field?
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_4.png" alt="query 4" width="500px"/>
+</p>
+
+5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_5.png" alt="query 5" width="500px"/>
+</p>
