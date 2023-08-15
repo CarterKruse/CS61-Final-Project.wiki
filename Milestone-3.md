@@ -32,7 +32,7 @@ The following embedded images/screenshots demonstrate the implemented schema in 
 
 **Database Tables**
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="300px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="400px"/>
 </p>
 
 The SQL script provides comments explaining the implementation of the database schema. _The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
