@@ -90,7 +90,7 @@ To import the data, select the newly created database schema (`premier_league`) 
 
 **Post-Import Manipulation/Transformation**
 
-After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned the conventions used in the entity relationship diagram.
+After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned to the conventions used in the entity relationship diagram.
 
 **Creation Of Tables**
 
