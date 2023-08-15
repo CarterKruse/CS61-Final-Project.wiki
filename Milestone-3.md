@@ -14,7 +14,7 @@ Include the SQL file on your project site, along with embedded images/screenshot
 
 ---
 
-Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To implement the schema/structure of the database (DDL), MySQL Workbench is used. On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_ddl.sql), which may be loaded into MySQL Workbench.
+Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To implement the schema/structure of the database (DDL), MySQL Workbench is used. On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_ddl.sql), which may be loaded into MySQL Workbench. The database schema is manually created, using the appropriate SQL commands to create tables that match the ERD.
 
 The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
 
@@ -35,7 +35,7 @@ The following embedded images/screenshots demonstrate the implemented schema in 
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="400px"/>
 </p>
 
-The SQL script provides comments explaining the implementation of the database schema. _The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
+_The SQL script provides comments explaining the implementation of the database schema. The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
 
 ---
 
@@ -51,6 +51,44 @@ On the project site, create a page/section that documents the approach. Include:
     - What, if any, data changes did you have to make to address any issues?
 
 Include a link to the database implementation details on the project site.
+
+---
+
+To implement the data from the data set into the database, various steps are required, most of which involve MySQL Workbench.
+
+**Pre-Import Manipulation/Transformation**
+Initially, the data set does not _appear_ to require modification prior to importing the data set into MySQL Workbench, though this is not the case. There is a slight error in the Kaggle file provided [here](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that records the season for a given player incorrectly. To correct this, the CSV file may be modified using Excel, highlighted as follows.
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_error.png" alt="excel error" width="500px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_corrected.png" alt="excel corrected" width="500px"/>
+</p>
+
+The CSV file in this GitHub project (found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.csv)) reflects the updated file, which corrects for this issue.
+
+Further, to use MySQL Workbench's "Table Data Import Wizard", the data must to be converted to JSON format, due to an error. To convert the CSV file, the following [website](https://tableconvert.com/csv-to-json) may be used. The JSON file is provided [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.json).
+
+Following this, any manipulation/transformation to the original data set may be accomplished following the import.
+
+**Import Processes**
+
+To import the data, the newly created database schema (`premier_league`) may be selected, and the "Table Data Import Wizard" is used to import the JSON file ([`final_premier_league_data.json`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.json)).
+
+
+
+
+
+
+- Description Of The Import Method
+- Import Code (If Relevant)
+- Explanation Of How You Prepared Your Data
+    - Did you update the data in CSV or other format before import?
+    - Did you decompose data after import?
+    - What, if any, data changes did you have to make to address any issues?
+
 
 ---
 
