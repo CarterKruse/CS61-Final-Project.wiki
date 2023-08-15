@@ -86,7 +86,7 @@ Fortunately, the CSV file does not need to be modified prior to importing the da
 
 **Import Processes**
 
-To import the data, select the newly created database schema (`premier_league`) and use the "Table Data Import Wizard" to import the CSV file (`final_premier_league_data.csv`).
+To import the data, select the newly created database schema (`premier_league`) and use the "Table Data Import Wizard" to import the CSV file (`premier_league_data.csv`).
 
 **Post-Import Manipulation/Transformation**
 
@@ -94,7 +94,7 @@ After the data is imported to MySQL, the columns/attributes from the table that 
 
 **Creation Of Tables**
 
-The following steps will be taken to create the relevant tables. For reference, the table `premier_league_data` refers to that produced by `final_premier_league_data.csv`.
+The following steps will be taken to create the relevant tables. For reference, the table `premier_league_data` refers to that produced by `premier_league_data.csv`.
 
 1) `CREATE` the `player_info` table that `SELECTS` the distinct player first/last name, year of birth, and nationality `FROM` the `premier_league_data` table.
     - `SET` an auto-increment integer `player_id` as the primary key of this table.
