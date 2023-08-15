@@ -60,32 +60,49 @@ To implement the data from the data set into the database, various steps are req
 Initially, the data set does not _appear_ to require modification prior to importing the data set into MySQL Workbench, though this is not the case. There is a slight error in the Kaggle file provided [here](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that records the season for a given player incorrectly. To correct this, the CSV file may be modified using Excel, highlighted as follows.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_error.png" alt="excel error" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_error.png" alt="excel error" width="700px"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_corrected.png" alt="excel corrected" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_corrected.png" alt="excel corrected" width="700px"/>
 </p>
 
 The CSV file in this GitHub project (found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.csv)) reflects the updated file, which corrects for this issue.
 
-Further, to use MySQL Workbench's "Table Data Import Wizard", the data must to be converted to JSON format, due to an error. To convert the CSV file, the following [website](https://tableconvert.com/csv-to-json) may be used. The JSON file is provided [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.json).
+Further, to use MySQL Workbench's "Table Data Import Wizard", the data must to be converted to JSON format, due to an error. To convert the CSV file, the following [website](https://tableconvert.com/csv-to-json) may be used. The JSON file is provided [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_data.json).
 
 Following this, any manipulation/transformation to the original data set may be accomplished following the import.
 
 **Import Processes**
 
-To import the data, the newly created database schema (`premier_league`) may be selected, and the "Table Data Import Wizard" is used to import the JSON file ([`final_premier_league_data.json`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.json)).
+To import the data, the newly created database schema (`premier_league`) may be selected, and the "Table Data Import Wizard" is used to import the JSON file (`premier_league_data.json`). Initially, the path of the JSON file must be selected, as follows.
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_path.png" alt="json path" width="700px"/>
+</p>
+
+Following this, the option to 'create a new table' is automatically selected, with the appropriate name `premier_league_data'. This serves as the destination of the "Table Data Import Wizard". Check the box that indicates dropping the table if it already exists, to ensure that we do not create duplicate tables.
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_table.png" alt="json table" width="700px"/>
+</p>
+
+Finally, the import settings configuration allows for modification of the data set prior to import. This provides a preview of the data set, and automatically detects that the data is in JSON formatting. Adjust the appropriate columns to be integers, rather than text, as demonstrated.
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_import_settings.png" alt="json import settings" width="700px"/>
+</p>
+
+**Post-Import Manipulation/Transformation**
 
 
 
 
-
+After the data is imported to MySQL, the columns/attributes from the table that are not relevant (as described previously) will be deleted. Following this we will rename columns so they are aligned the conventions used in the entity relationship diagram.
 
 - Description Of The Import Method
 - Import Code (If Relevant)
-- Explanation Of How You Prepared Your Data
-    - Did you update the data in CSV or other format before import?
+
     - Did you decompose data after import?
     - What, if any, data changes did you have to make to address any issues?
 
