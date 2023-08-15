@@ -116,23 +116,38 @@ On the project site, document the query and the results. Provide a brief descrip
 
 ---
 
-To demonstrate a successful database implementation, the following SQL queries are executed to answer the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the query and the results, providing a brief description of the findings.
+To demonstrate a successful database implementation, the following SQL queries are executed to answer the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the queries and the results, providing a brief description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_query.sql), which may be loaded into MySQL Workbench.
 
 _The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._ 
 
-
-
-
- and include a link to the query information on the project site.
-
-
-
-
-
+**Questions/Queries**
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
-Which players had the highest "on target" percentage, and which had the highest "scoring" percentage? Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
-Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
-Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
-Is there a relationship between a player's fouls (including yellow/red cards, offsides) and their position on the field?
+**SQL Query**
+`SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+	squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
+    goals AS `Goals`, assists AS `Assists`, goals + assists AS `Combined`
+FROM player_season
+	JOIN player_info
+		USING (player_id)
+	JOIN season
+		USING (season_id)
+	JOIN team_info
+		USING (player_season_id)
+	JOIN offensive_stats
+		USING (player_season_id)
+WHERE position != "DF"
+ORDER BY market_value DESC
+LIMIT 20;`
+
+**Results**
+
+
+2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage? Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
+
+4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
+
+5) Is there a relationship between a player's fouls (including yellow/red cards, offsides) and their position on the field?
