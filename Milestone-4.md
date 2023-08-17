@@ -20,7 +20,7 @@ Now that you have a working database, you can explore the integration of additio
 ---
 
 _Guidelines_
-- You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features-enhancements).
+- You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
   - Tutorials and other online resources are great and should be utilized - but make sure that your features are consistent with the effort expectation.
 - Document the process on the site. I recommend keeping a timeline/journal of your progress. Not only does this demonstrate the work you put in, it also highlights the process and may be a good tool for "lessons learned".
 - Please cite all resources that are used on the project site. A references page, footnotes, or page specific endnotes are all fine - as long as references are included.
@@ -36,7 +36,7 @@ On the project site, create a page/section that documents the approach and findi
 
 Include:
 - The questions and the results.
-- The format of the results may vary based on the enhancements you implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features-enhancements).
+- The format of the results may vary based on the enhancements you implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements).
   - If you did data analytics or visualizations, the results should highlight analytical conclusions.
   - If the enhancements were more system focused (automation, authentication), it is okay to have more raw data and explain how you might interpret the results.
 
@@ -52,6 +52,6 @@ _Guidelines/Suggestions_
 
 **Documentation/Wiki**: Review and revise your documentation/wiki to ensure it provides comprehensive documentation for your project. Include sections that cover project overview, data set info, database design, implementation, and technical details from the milestone work. Including screenshots or diagrams where applicable is great to enhance understanding. Include reflection and/or troubleshooting section(s) to address issues and solutions that highlight your learning.
 
-**Project Summary**: This is aligned with [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features-enhancements) above. It is a good idea to create a separate page or section in your documentation/wiki to showcase the project's functionality and features. Provide examples of the most important queries, use cases, or scenarios that the project can handle. Using formatted code snippets, screenshots, and concise explanations demonstrates the project to users.
+**Project Summary**: This is aligned with [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements) above. It is a good idea to create a separate page or section in your documentation/wiki to showcase the project's functionality and features. Provide examples of the most important queries, use cases, or scenarios that the project can handle. Using formatted code snippets, screenshots, and concise explanations demonstrates the project to users.
 
 **Organization & Navigation**: Ensure that the pages are well-organized, with clear headings and subheadings for easy navigation. Consider creating a table of contents or navigation menu on the wiki's home page.
