@@ -48,6 +48,7 @@ Include your reflections on the process of building a database with a goal of le
 The goal of this task is to finalize the project site to effectively showcase the database project to potential users, collaborators, and employers. While continuing with GitHub is great for this, folks are free to use whichever platform you want, as long as it highlights the project.
 
 _Guidelines/Suggestions_
+
 **Repository Enhancement**: Review your repository structure and organization. If relevant, update the repository's [README.md](https://github.com/CarterKruse/CS61-Final-Project/blob/main/README.md) file to include a concise project description, key features, installation instructions, and any necessary set-up information. Ensure that any code is well-documented with comments and follows a consistent coding style.
 
 **Documentation/Wiki**: Review and revise your documentation/wiki to ensure it provides comprehensive documentation for your project. Include sections that cover project overview, data set info, database design, implementation, and technical details from the milestone work. Including screenshots or diagrams where applicable is great to enhance understanding. Include reflection and/or troubleshooting section(s) to address issues and solutions that highlight your learning.
