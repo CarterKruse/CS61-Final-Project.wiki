@@ -30,7 +30,7 @@ _Guidelines_
 ---
 
 #### Task 2: Answering Questions
-- Show that you can use the database to answer the questions (or similar ones) that you posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1).
+Show that you can use the database to answer the questions (or similar ones) that you posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1).
 
 On the project site, create a page/section that documents the approach and findings.
 
