@@ -56,3 +56,5 @@ _Guidelines/Suggestions_
 **Project Summary**: This is aligned with [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements) above. It is a good idea to create a separate page or section in your documentation/wiki to showcase the project's functionality and features. Provide examples of the most important queries, use cases, or scenarios that the project can handle. Using formatted code snippets, screenshots, and concise explanations demonstrates the project to users.
 
 **Organization & Navigation**: Ensure that the pages are well-organized, with clear headings and subheadings for easy navigation. Consider creating a table of contents or navigation menu on the wiki's home page.
+
+---
