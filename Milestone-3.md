@@ -360,7 +360,7 @@ FROM player_season
     JOIN foul_stats
         USING (player_season_id)
 ORDER BY fouls DESC
-LIMIT 50;
+LIMIT 20;
 ```
 
 | Player              | Squad                        | Season    | Position | Yellows | Reds    | Fouls  |
