@@ -126,6 +126,23 @@ _The aim is to develop queries that demonstrate complexity and include thorough 
 
 The following demonstrates that players that are more successful, as determined by the number of goals and assists in a given season, tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we exclude defenders, as they do not tend to score/assist many goals.
 
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
+    goals AS `Goals`, assists AS `Assists`, (goals + assists) AS `Combined`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+WHERE position != "DF"
+ORDER BY market_value DESC
+LIMIT 20;
+```
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_1.png" alt="query 1" width="500px"/>
 </p>
@@ -133,6 +150,23 @@ The following demonstrates that players that are more successful, as determined 
 2A) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, (sot / shots) AS `On Target %`,
+    (goals / shots) AS `Scoring %`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+ORDER BY (goals / shots) DESC
+LIMIT 50;
+```
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2a.png" alt="query 2a" width="500px"/>
@@ -142,6 +176,22 @@ The following demonstrates that the players with the highest "scoring" percentag
 
 The following demonstrates that the teams with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. Given that we are using aggregate results (across a team for a given season), the impact of outliers is much less significant than in the previous query.
 
+```sql
+SELECT squad AS `Squad`, season AS `Season`,
+    AVG(sot / shots) AS `On Target %`, AVG(goals / shots) AS `Scoring %`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+GROUP BY squad, season
+ORDER BY AVG(goals / shots) DESC
+LIMIT 20;
+```
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_2b.png" alt="query 2b" width="500px"/>
 </p>
@@ -149,6 +199,24 @@ The following demonstrates that the teams with the highest "scoring" percentage 
 3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
 
 The following demonstrates that teams tend to score more often on corners than on free kicks or penalty kicks, at least according to the data. The results show the teams that tend to be consistently successful on set pieces across seasons. In this query, we use aggregate results (across a team for a given season) to provide a more general overview.
+
+```sql
+SELECT squad AS `Squad`, season AS `Season`,
+    SUM(fk_goal) AS `Free Kick Goals`, SUM(pk_scored) AS `PK Goals`,
+    SUM(corners) AS `Corner Goals`, SUM(fk_goal + pk_scored + corners) AS `Combined`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+GROUP BY squad, season
+ORDER BY AVG(fk_goal + pk_scored + corners) DESC
+LIMIT 20;
+```
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_3.png" alt="query 3" width="500px"/>
@@ -158,6 +226,21 @@ The following demonstrates that teams tend to score more often on corners than o
 
 The following demonstrates that players between the age of 22 and 27 tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we calculate the age of a player (a derived attribute) from the given season and a player's birth year.
 
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    LEFT(season, 4) - born AS `Age`, squad AS `Squad`, season AS `Season`,
+    market_value AS `Market Value`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+ORDER BY market_value DESC
+LIMIT 20;
+```
+
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_4.png" alt="query 4" width="500px"/>
 </p>
@@ -165,6 +248,23 @@ The following demonstrates that players between the age of 22 and 27 tend to com
 5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
 
 The following demonstrates that players who have a lot of fouls tend to be in forward or midfield positions on the field. The results show the players that consistently foul more often, and it is particularly interesting to highlight the positive correlation between the number of yellow/red cards a player receives and the number of fouls they have.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, position AS `Position`,
+    yellow AS `Yellows`, red AS `Reds`, fouls AS `Fouls`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN foul_stats
+        USING (player_season_id)
+ORDER BY fouls DESC
+LIMIT 50;
+```
 
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/query_5.png" alt="query 5" width="500px"/>
