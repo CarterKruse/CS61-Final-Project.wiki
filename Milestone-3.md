@@ -20,19 +20,19 @@ The following is an image of the ERD for the database that identifies tables, co
 
 **Entity Relationship Diagram**
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
 </p>
 
 The following embedded images/screenshots demonstrate the implemented schema in the project documentation, both from the 'Schemas' tab and using the `SHOW TABLES` command in MySQL Workbench.
 
 **Database Schema**
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_schema.png" alt="schema information" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/premier_league_schema.png" alt="schema information" width="500px"/>
 </p>
 
 **Database Tables**
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_tables.png" alt="tables information" width="400px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/premier_league_tables.png" alt="tables information" width="400px"/>
 </p>
 
 _The SQL script provides comments explaining the implementation of the database schema. The aim is to show that the creation of the database schema (via MySQL Workbench) is well-documented, appropriate, and thoroughly detailed. In this sense, the SQL script and associated documentation meets the specified requirements and demonstrates success, while highlighting a further level of detail._
@@ -60,11 +60,11 @@ To implement the data from the data set into the database, various steps are req
 Initially, the data set does not _appear_ to require modification prior to importing the data set into MySQL Workbench, though this is not the case. There is a slight error in the Kaggle file provided [here](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that records the season for a given player incorrectly. To correct this, the CSV file may be modified using Excel, highlighted as follows. (This represents a data change that has to be made to address issues.)
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_error.png" alt="excel error" width="700px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/excel_error.png" alt="excel error" width="700px"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/excel_corrected.png" alt="excel corrected" width="700px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/excel_corrected.png" alt="excel corrected" width="700px"/>
 </p>
 
 The CSV file in this GitHub project (found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.csv)) reflects the updated file, which corrects for this issue.
@@ -78,19 +78,19 @@ Following this, any manipulation/transformation to the original data set may be 
 To import the data, the newly created database schema (`premier_league`) may be selected, and the "Table Data Import Wizard" is used to import the JSON file (`premier_league_data.json`). Initially, the path of the JSON file must be selected, as follows.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_path.png" alt="json path" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/json_path.png" alt="json path" width="500px"/>
 </p>
 
 Following this, the option to 'create a new table' is automatically selected, with the appropriate name `premier_league_data'. This serves as the destination of the "Table Data Import Wizard". Check the box that indicates dropping the table if it already exists, to ensure that we do not create duplicate tables.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_table.png" alt="json table" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/json_table.png" alt="json table" width="500px"/>
 </p>
 
 Finally, the import settings configuration allows for modification of the data set prior to import. This provides a preview of the data set, and automatically detects that the data is in JSON formatting. Adjust the appropriate columns to be integers, rather than text, as demonstrated.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/json_import_settings.png" alt="json import settings" width="500px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/json_import_settings.png" alt="json import settings" width="500px"/>
 </p>
 
 **Post-Import Manipulation/Transformation**
