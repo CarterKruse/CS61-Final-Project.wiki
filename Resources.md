@@ -9,6 +9,9 @@
 [Localhost](https://devpractical.com/host-a-html-page-on-localhost/)
 - Used to create a localhost server based on an html web page.
 
+**R - Data Visualization**
+[Robert Cooper, Dartmouth Professor](https://www.youtube.com/@robertcooper9537)
+
 **SciKit Learn**
 
 [Metrics](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
