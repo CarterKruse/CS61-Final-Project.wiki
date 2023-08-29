@@ -10,6 +10,7 @@
 - Used to create a localhost server based on an html web page.
 
 **R - Data Visualization**
+
 [Robert Cooper, Dartmouth Professor](https://www.youtube.com/@robertcooper9537)
 
 **SciKit Learn**
@@ -17,6 +18,7 @@
 [Metrics](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
 
 **Tensorflow**
+
 [Main](https://www.tensorflow.org/)
 [Tutorial](https://www.youtube.com/watch?v=tPYj3fFJGjk)
 
