@@ -16,7 +16,7 @@ The SciKit [Metrics](https://scikit-learn.org/stable/modules/classes.html#module
 
 **Tensorflow**
 
-[Tensorflow](https://www.tensorflow.org/) is an open-source machine-learning library for Python. The [Guide](https://www.tensorflow.org/guide/basics) provides information about the basics, while this [tutorial](https://www.youtube.com/watch?v=tPYj3fFJGjk) covers concepts in further depth, with examples/code.
+[Tensorflow](https://www.tensorflow.org/) is an open-source machine-learning library for Python. The [guide](https://www.tensorflow.org/guide/basics) provides information about the basics, while this [tutorial](https://www.youtube.com/watch?v=tPYj3fFJGjk) covers concepts in further depth, with examples/code.
 
 **Machine Learning**
 
