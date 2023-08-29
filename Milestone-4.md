@@ -122,6 +122,7 @@ FROM player_season
         USING (player_season_id)
     JOIN offensive_stats
         USING (player_season_id)
+WHERE shots > 10
 ORDER BY (goals / shots) DESC
 LIMIT 20;
 ```
