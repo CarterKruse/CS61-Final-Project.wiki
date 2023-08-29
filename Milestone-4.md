@@ -349,7 +349,7 @@ LIMIT 20;
 | Wilfred Ndidi       | Leicester City               | 2017-2018 | DF       | 6       | 2       | 60     |
 | Erik Pieters        | Stoke City                   | 2017-2018 | DF       | 5       | 0       | 58     |
 
----
+##### Visualizations
 
 While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The animated visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to the visualization enhancement implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
 
