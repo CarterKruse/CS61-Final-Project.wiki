@@ -66,7 +66,9 @@ session_unset();
 session_destroy();
 ```
 
-The following [video](https://drive.google.com/file/d/1HRmRgOlkTm3NE-D_npTjfDrhG8LVP9ET/view?usp=sharing) demonstrates the use of the front-end web application, including login, data visualizations, and logout.
+#### [Video](https://drive.google.com/file/d/1HRmRgOlkTm3NE-D_npTjfDrhG8LVP9ET/view?usp=sharing)
+
+Please see this! The video demonstrates the use of the front-end web application, including login, data visualizations, and logout.
 
 ---
 
