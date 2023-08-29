@@ -332,31 +332,31 @@ While the questions and the results are provided in table format above, the foll
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_1.gif" width=300px/>
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_1.gif" style="height:300px;">
 </p>
 
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_1.gif"/>
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_1.gif" style="height:300px;"/>
 </p>
 
 2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_2.gif" />
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_2.gif" style="height:300px;"/>
 </p>
 
 3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_3.gif" />
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_3.gif" style="height:300px;"/>
 </p>
 
 4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_4.gif" />
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_4.gif" style="height:300px;"/>
 </p>
 
 5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
