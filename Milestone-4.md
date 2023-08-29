@@ -9,13 +9,13 @@ _The aim is to show that the documentation is not only correct and complete, but
 
 #### Task 1: Database Features & Enhancements
 Now that you have a working database, you can explore the integration of additional features that are of interest to you. These can include but are not limited to:
-- **Front End**: Develop a "client" that allows users to interact with the database. This can be for queries, updates, or both. It can utilize server-side (Python, PHP, Node.js, Ruby...), client-side (JavaScript) for web apps - or a mobile app is an option too.
-- **Data Analytics**: Add data analytics capabilities by integrating SQL libraries or tools like R or Python to perform statistical analysis, data mining, or predictive modeling on the database.
-- **User Authentication & Authorization**: Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions.
-- **Visualizations (Reports & Dashboards)**: Build reports and dashboards using visualization tools to provide meaningful insights into the data. This could involve generating charts, graphs, and tables to showcase trends and patterns.
-- **Automation**: Implement automation tasks, such as scheduled backups, data cleanup, or sending notifications based on certain conditions.
-- **Performance Optimization**: Analyze and optimize the database's performance. This could involve indexing strategies, query optimization, and normalization techniques.
-- **Geospatial Data**: If relevant, incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries.
+- **Front End:** Develop a "client" that allows users to interact with the database. This can be for queries, updates, or both. It can utilize server-side (Python, PHP, Node.js, Ruby...), client-side (JavaScript) for web apps - or a mobile app is an option too.
+- **Data Analytics:** Add data analytics capabilities by integrating SQL libraries or tools like R or Python to perform statistical analysis, data mining, or predictive modeling on the database.
+- **User Authentication & Authorization:** Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions.
+- **Visualizations (Reports & Dashboards):** Build reports and dashboards using visualization tools to provide meaningful insights into the data. This could involve generating charts, graphs, and tables to showcase trends and patterns.
+- **Automation:** Implement automation tasks, such as scheduled backups, data cleanup, or sending notifications based on certain conditions.
+- **Performance Optimization:** Analyze and optimize the database's performance. This could involve indexing strategies, query optimization, and normalization techniques.
+- **Geospatial Data:** If relevant, incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries.
 
 ---
 
@@ -35,33 +35,15 @@ With a database established, exploration of the integration of various additiona
 
 For this project, the following enhancements were implemented:
 
-**Front End**: A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
+**Front End:** A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
 
-**Data Analytics**: Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a neural network (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
+**Data Analytics:** Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a neural network (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
 
-**Visualizations (Reports & Dashboards)**: Using a SQL library for R, alongside the front-end web application, a report/dashboard was built using visualization tools to provide meaningful insights into the data. This involved generating animated plots (bar charts) to showcase trends and patterns.
+**Visualizations (Reports & Dashboards):** Using a SQL library for R, alongside the front-end web application, a report/dashboard was built using visualization tools to provide meaningful insights into the data. This involved generating animated plots (bar charts) to showcase trends and patterns.
 
-**User Authentication & Authorization**:
+**User Authentication & Authorization:** A user authentication and authorization system is implemented to control access to the database, specifically the front-end web application that allows for visualization of the data analytics. While this may be enhanced to involve creating user roles, securing sensitive data, and managing user permissions, there is not much reason to include this.
 
----
-
-User Authentication and Authorization: Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions
-
-There is not much reason to include user authentication and authorization, as we aim for the database to be manipulated by individuals, so that they can play around with it as much as they want to. In other words, there is no harm of integrity with the database, as we already have an original copy that is not able to be modified. This is the idea of open-source software.
-
-A user authentication and authorization system to control access to the database would only limit the abilities of querying/modifying the database on this local computer. Thus, creating user roles, securing "sensistive" data, and managing user permissions would only serve to create confusion on this local computer, depending on the access control. Ideally, the person operating the local computer would simply not make a mistake, and only operate on the data they aim to.
-
----
-
-
-These can include but are not limited to:
-
-- **Data Analytics**: Add data analytics capabilities by integrating SQL libraries or tools like R or Python to perform statistical analysis, data mining, or predictive modeling on the database.
-- **User Authentication & Authorization**: Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions.
-- **Visualizations (Reports & Dashboards)**: Build reports and dashboards using visualization tools to provide meaningful insights into the data. This could involve generating charts, graphs, and tables to showcase trends and patterns.
-- **Automation**: Implement automation tasks, such as scheduled backups, data cleanup, or sending notifications based on certain conditions.
-- **Performance Optimization**: Analyze and optimize the database's performance. This could involve indexing strategies, query optimization, and normalization techniques.
-- **Geospatial Data**: If relevant, incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries.
+_Open Source:_ For this project, the aim is to allow the database to be manipulated by individuals, inspiring further exploration as opposed to privacy. There is no harm of integrity with the database, as the original copy is not subject to modification. This is the idea of open-source software.  By implementing a system to control access to the database, we would only limit the abilities of querying/modifying the database. Thus, creating user roles, securing "sensitive" data, and managing user permissions would serve only to create confusion with respect to access control.
 
 ---
 
