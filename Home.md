@@ -17,12 +17,12 @@
 
 #### Key Features
 
+This project site is demonstrated by the enhancements to the relational database, located [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Enhancements).
+
 **Terms:** Relational Database, Entity-Relationship Diagram, MySQL Workbench, Schema, Query
 **Data:** CSV, JSON
 **Languages:** Python, R, PHP, CSS, JavaScript
 **Libraries:** `tensorflow`, `pandas`, `numpy`, `matplotlib`, `sklearn`, `tidyverse`, `ggplot`, `gganimate`
-
-[Enhancements](https://github.com/CarterKruse/CS61-Final-Project/wiki/Enhancements)
 
 #### Installation / Set-Up
 
