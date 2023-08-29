@@ -28,7 +28,7 @@ The SciKit [Metrics](https://scikit-learn.org/stable/modules/classes.html#module
 
 **GIT**
 
-Sometimes... mistakes are made. This [site](https://www.linode.com/docs/guides/how-to-undo-git-commit/) and this [site](https://devconnected.com/how-to-undo-last-git-commit/) review how to undo a previous GIT commit.
+Sometimes... mistakes are made. To undo a previous git commit, consider this [site](https://www.linode.com/docs/guides/how-to-undo-git-commit/) or this [site](https://devconnected.com/how-to-undo-last-git-commit/).
 
 **ChatGPT**
 
