@@ -105,6 +105,8 @@ LIMIT 20;
 | Leroy Sané       | Manchester City    | 2018-2019  | 90000000     | 10    | 10      | 20    |
 | N'Golo Kanté     | Leicester City     | 2015-2016  | 88000000     | 1     | 4       | 5     |
 
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_1.gif)
+
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%. To do so, we implement the condition that the number of shots taken in a given season must be greater than 10.
@@ -150,6 +152,8 @@ LIMIT 20;
 | Cenk Tosun               | Everton               | 2017-2018 | 0.4211      | 0.2632    |
 | Anthony Martial          | Manchester United     | 2018-2019 | 0.5897      | 0.2564    |
 
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_2_1.gif)
+
 2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 The following demonstrates that the teams with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. Given that we are using aggregate results (across a team for a given season), the impact of outliers is much less significant than in the previous query.
@@ -193,6 +197,8 @@ LIMIT 20;
 | Crystal Palace       | 2016-2017 | 0.26465625  | 0.10876250 |
 | AFC Bournemouth      | 2016-2017 | 0.32457222  | 0.10438889 |
 | Everton              | 2017-2018 | 0.58751111  | 0.10371111 |
+
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_2_1.gif)
 
 3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
 
@@ -239,6 +245,8 @@ LIMIT 20;
 | Crystal Palace  | 2018-2019  | 1               | 10       | 205          | 216       |
 | Arsenal         | 2017-2018  | 0               | 4        | 224          | 228       |
 
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_3.gif)
+
 4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
 
 The following demonstrates that players between the age of 22 and 27 tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we calculate the age of a player (a derived attribute) from the given season and a player's birth year.
@@ -280,6 +288,8 @@ LIMIT 20;
 | Bernardo Silva    | 24  | Manchester City    | 2018-2019  | 90,000,000     |
 | Leroy Sané        | 22  | Manchester City    | 2018-2019  | 90,000,000     |
 | Christian Eriksen | 24  | Tottenham          | 2016-2017  | 88,000,000     |
+
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_4.gif)
 
 5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
 
@@ -324,6 +334,8 @@ LIMIT 20;
 | Luka Milivojevic    | Crystal Palace               | 2018-2019 | MF       | 10      | 0       | 60     |
 | Wilfred Ndidi       | Leicester City               | 2017-2018 | DF       | 6       | 2       | 60     |
 | Erik Pieters        | Stoke City                   | 2017-2018 | DF       | 5       | 0       | 58     |
+
+![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_5.gif)
 
 ---
 
