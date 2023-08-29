@@ -17,7 +17,7 @@ Recall that the data set is a CSV file of Premier League soccer player statistic
 
 **Entity Relationship Diagram**
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/premier_league_erd.png" alt="entity relationship diagram" width="600px"/>
 </p>
 
 On this project site, the embedded image provides ample description of the ERD, though the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.mwb) provides direct access to the '.mwb' file, which may be loaded into MySQL Workbench.
