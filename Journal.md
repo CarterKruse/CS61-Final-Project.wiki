@@ -1,5 +1,3 @@
-#### Journal
-
 _The aim is to show that the documentation is not only correct and complete, but thorough and well-organized, highlighting a further level of detail._
 
 **August 22nd, 2023 (Planning):**
@@ -38,5 +36,3 @@ _The aim is to show that the documentation is not only correct and complete, but
 - Further enhance the user authentication and authorization system to include more advanced features such as managing user permissions and securing sensitive data.
 - Continuously improve the data analytics capabilities by adding more complex analysis techniques and visualizations based on user feedback and needs.
 - Fine-tune the neural network model and explore other machine learning algorithms to improve the accuracy of market value predictions.
-
----
