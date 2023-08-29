@@ -20,7 +20,7 @@ Now that you have a working database, you can explore the integration of additio
 ---
 
 _Guidelines_
-- You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
+- You should expect to spend at least 12 hours working on [Milestone 4](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
   - Tutorials and other online resources are great and should be utilized - but make sure that your features are consistent with the effort expectation.
 - Document the process on the site. I recommend keeping a timeline/journal of your progress. Not only does this demonstrate the work you put in, it also highlights the process and may be a good tool for "lessons learned".
 - Please cite all resources that are used on the project site. A references page, footnotes, or page specific endnotes are all fine - as long as references are included.
@@ -43,7 +43,7 @@ For this project, the following enhancements were implemented.
 
 **Front End:** A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
 
-**Data Analytics:** Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a neural network (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
+**Data Analytics:** Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a _neural network_ (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
 
 **Visualizations (Reports & Dashboards):** Using a SQL library for R, alongside the front-end web application, a report/dashboard was built using visualization tools to provide meaningful insights into the data. This involved generating animated plots (bar charts) to showcase trends and patterns.
 
@@ -53,33 +53,13 @@ _Open Source:_ For this project, the aim is to allow the database to be manipula
 
 ---
 
+For this project, over 20 hours were spent working on [Milestone 4](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4), the majority of which was spent on [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements). While tutorials and other online resources were utilized, the features are consistent with the effort expected for this project.
 
-The link to the files used for learning Tensorflow may be found [here](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing).
+The process is well documented, with a timeline/journal of progress located [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal). This demonstrates the work, while highlighting the process and indicating the various "lessons learned". The resources used in the creation of this project are documented [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Resources). The page is simply a list of references that are helpful when working with the database and enhancements.
 
-
-
-_Guidelines_
-- You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
-  - Tutorials and other online resources are great and should be utilized - but make sure that your features are consistent with the effort expectation.
-- Document the process on the site. I recommend keeping a timeline/journal of your progress. Not only does this demonstrate the work you put in, it also highlights the process and may be a good tool for "lessons learned".
-- Please cite all resources that are used on the project site. A references page, footnotes, or page specific endnotes are all fine - as long as references are included.
-- Document the enhancement. Create a page (or multiple) on the enhancement that details how it was implemented and how it works.
-  - Include screenshots of the enhancements on your site to demonstrate success.
+The enhancements, along with the implementations, are appropriately documented [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Enhancements). This page details how each enhancement of the database works, and includes screenshots on this project site to demonstrate success.
 
 ---
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 #### Task 2: Answering Questions
 Show that you can use the database to answer the questions (or similar ones) that you posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1).
@@ -100,7 +80,7 @@ To demonstrate successful database implementation, the following SQL queries are
 
 _The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._
 
-_Further, the database is correctly (and thoroughly) used to answer the proposed questions, and extensive (proper) documentation highlights a demonstration of learning._
+_The database is correctly (and thoroughly) used to answer the proposed questions, and extensive (proper) documentation highlights a demonstration of learning._
 
 **Questions/Queries**
 
@@ -371,9 +351,9 @@ LIMIT 20;
 
 ---
 
-While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The transitioning visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to the enhancement implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
+While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The animated visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to the visualization enhancement implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
 
-To create the visualizations, the R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R") was used. This script is responsible for creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The `tidyverse`, `devtools`, `gganimate`, `magick`, and `RMySQL` packages are used for the proper formatting and animation.
+To create the visualizations, the R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R") is used. This script is responsible for creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The `tidyverse`, `devtools`, `gganimate`, `magick`, and `RMySQL` packages are used for the proper formatting and animation.
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
@@ -433,15 +413,3 @@ _Guidelines/Suggestions_
 _The aim is to create a (very) thorough, well-organized site, which includes all of the required sections (with references/citations), as an outstanding showcase of the project. In this sense, _none_ of the sections are missing (and no elements are missing) and the site is highly detailed (in _all_ sections), with good navigation. The sophistication and detail provided highlight a further level of complexity/understanding._
 
 To this end, the project site is completely finalized, and serves as an effective, outstanding showcase of the database project to potential users, collaborators, and employers. The use of GitHub (as opposed to other platforms) is used to highlight the project.
-
----
-
-_Responses_
-
-**Repository Enhancement**: The repository structure and organization is appropriate for the context of this project. The repository's [README.md](https://github.com/CarterKruse/CS61-Final-Project/blob/main/README.md) file is updated to include a concise project description, key features, installation instructions, and any necessary set-up information. All of the code is well-documented with comments and follows a consistent coding style.
-
-**Documentation/Wiki**: The documentation/wiki has been reviewed/revise to ensure it provides comprehensive documentation for the project. There are sections that cover project overview, data set info, database design, implementation, and technical details from the milestone work. Various screenshots/diagrams are included where applicable to enhance understanding. There are reflection and troubleshooting sections to address issues and solutions that highlight learning.
-
-**Project Summary**: There is a separate page/section in the documentation/wiki that showcases the project's functionality and features, aligned with [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements). Examples are provided of the most important queries, use cases, or scenarios that the project can handle. Formatted code snippets, screenshots, and concise explanations demonstrate the project to users.
-
-**Organization & Navigation**: The pages are well-organized, with clear headings and subheadings for easy navigation. There is a table of contents/navigation menu on the wiki's home page.
