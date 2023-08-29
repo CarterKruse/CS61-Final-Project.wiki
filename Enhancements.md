@@ -1,75 +1,233 @@
-WHY IS NOTHING UPLOADING?!?!
+#### Front-End & User Authentication / Authorization
 
-#### Front End
+The front-end web application contains a simple "client" that allows users to interact with the database, primarily viewing the results of the _R_ visualizations/animations produced for the proposed queries. This "client" is hosted on `localhost`, which requires the set-up described on the the [Home](https://github.com/CarterKruse/CS61-Final-Project/wiki) page. The web application is primarily built using simple PHP, HTML, and CSS, though further implementation would involve using server-side PHP and client-side JavaScript to allow for querying/manipulation of the database.
 
-A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
+The following files are relevant:
 
-The "client" is hosted on `localhost`, which requires the set-up described on the [Home](https://github.com/CarterKruse/CS61-Final-Project/wiki) page. The client is based on PHP, which incorporates HTML (along with the relevant CSS).
+[**`db_conn.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/db_conn.php) is responsible for the connection to the MySQL database, which is attempted with the following code:
 
-Create a simple HTML, CSS, and JS website to host the general overview of the data, along with the results.
+```php
+try {
+    $conn = mysqli_connect($sname, $uname, $password, $db_name);
+} catch (mysqli_sql_exception $e) {
+    die ("Database Connection Error");
+}
+```
 
-[](https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/video.mov)
-
-Login Page
-<p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="600px"/>
-</p>
-
-Home Page
-<p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="600px"/>
-</p>
-
-SQL Injection Query
-<p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="600px"/>
-</p>
-
-SQL Injection Query Result
-<p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="600px"/>
-</p>
-
-#### Data Analytics
-
-Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a _neural network_ (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
-
-Tensorflow is used to develop a model that analyzes and determines the market value of a player.
-
-The link to the files used for learning Tensorflow may be found [here](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing).
-
-#### Visualizations (Reports & Dashboards)
-
-Using a SQL library for R, alongside the front-end web application, a report/dashboard was built using visualization tools to provide meaningful insights into the data. This involved generating animated plots (bar charts) to showcase trends and patterns.
-
-R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R")
-
-Creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The `tidyverse`, `devtools`, `gganimate`, `magick`, and `RMySQL` packages are used for the proper formatting and animation.
-
-#### User Authentication & Authorization
-
-A user authentication and authorization system is implemented to control access to the database, specifically the front-end web application that allows for visualization of the data analytics. While this may be enhanced to involve creating user roles, securing sensitive data, and managing user permissions, there is not much reason to include this.
-
-The `home.php` page includes the following line of code, which is responsible for the user authorization:
+[**`home.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/home.php) holds the main HTML content and determines the structure of the website. Access (user authorization) is determined according to whether or not the session ID and username are set, using the following code:
 
 ```php
 if (isset($_SESSION['id']) && isset($_SESSION['username']))
 ```
 
-A PHP login page is implemented, which provides access to the data visualization given a username and password.
+The home page for the front-end web application is displayed as follows:
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="600px"/>
+</p>
 
-Preventing SQL Injection
+[**`index.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/index.php) holds the HTML content for the login page, which is the default. The `POST` method is used to submit the username and password. If there is an error with the input (either username or password), the following code handles it:
 
-```PHP
-mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+```php
+<?php if (isset($_GET['error'])) { ?>
+    <p class="error"><?php echo $_GET['error']; ?></p>
+<?php } ?>
+```
 
-try {
-    $conn = mysqli_connect($sname, $uname, $password, $db_name);
-} catch (mysqli_sql_exception $e) {
-    die ("Database Connection Error: SQL Injection Detected!");
+[**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) is responsible for logging an individual into the front-end web application. The `validate()` function is used to clean up the username and password entries, as follows, while the rest of the code handles checking if the username and password are correct (user authentication).
+
+```php
+function validate($data) {
+    $data = trim($data);
+    $data = stripslashes($data);
+    $data = htmlspecialchars($data);
+    return $data;
 }
 ```
 
+The login page for the front-end web application is displayed as follows:
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="600px"/>
+</p>
+
+The **`login.php`** script properly accounts for SQL injections, demonstrated as follows:
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="600px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_results.png" alt="sql injection query results" width="600px"/>
+</p>
+
+[**`logout.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/logout.php) is responsible for logging an individual out of the front-end web application.
+
+```php
+session_start();
+session_unset();
+session_destroy();
+```
+
+The following [video](https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/video.mov) demonstrates the use of the front-end web application, including login, data visualizations, and logout.
+
 ---
 
-_Open Source:_ For this project, the aim is to allow the database to be manipulated by individuals, inspiring further exploration as opposed to privacy. There is no harm of integrity with the database, as the original copy is not subject to modification. This is the idea of open-source software.  By implementing a system to control access to the database, we would only limit the abilities of querying/modifying the database. Thus, creating user roles, securing "sensitive" data, and managing user permissions would serve only to create confusion with respect to access control.
+As highlighted, a user authentication/authorization system is implemented to control access to the database, specifically the front-end web page that displays the visualization of the data analytics. While this may be enhanced to involve creating user roles, securing sensitive data, and managing user permissions, there is not much reason to include this.
+
+To create this user authentication/authorization system, the SQL database required modification, namely by creating a new table `users` with the following columns: `id`, `username`, `password`. This is accomplished in a separate SQL script from the previous implementations, specifically [**`premier_league_authentication.sql`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_authentication.sql).
+
+The creation of the table and insertion of the data into the table is given as follows:
+
+```sql
+CREATE TABLE IF NOT EXISTS users
+(
+	# User ID assigned to each user.
+	id INT UNSIGNED UNIQUE NOT NULL AUTO_INCREMENT,
+    username VARCHAR(45) NOT NULL, # Username
+    password VARCHAR(90) NOT NULL, # Password
+    PRIMARY KEY (id)
+);
+
+INSERT INTO users (username, password)
+	VALUES ('username', 'password');
+```
+
+#### Data Analytics / Machine Learning
+
+To provide the database with data analytics, various capabilities in _R_ are easily at hand when implementing an SQL library. However, the focus of this will be on visualization, which will be explained in the following section.
+
+A machine learning model (in the form of a dense _neural network_) is implemented using Python to perform statistical analysis, data mining, and predictive modelling. This neural network (implemented using _Tensorflow_) is responsible for predicting player market values based on the other characteristics/aspects provided in the database.
+
+To learn _Tensorflow_ this (link](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing) to a series of Jupyter notebook files is informative. While the scope of this content goes beyond that of this project, it is an important resource to consider for machine learning models.
+
+In predicting Premier League players' market values according to the statistics presented in the database, the following files are relevant:
+
+[**`neural_network.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/neural_network.py) acts as a wrapper class, providing a simple implementation of the various methods in this exploration.
+
+[**`connect.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/connect.py) is responsible for the connection to the MySQL database, along with manipulation of the `pandas` dataframe. To connect, the following code is used:
+
+```python
+mydb = mysql.connector.connect (
+    host = 'localhost',
+    user = 'root',
+    password = 'password',
+    database = 'premier_league'
+)
+
+mycursor = mydb.cursor()
+```
+
+A comprehensive query is implemented to gather all of the data from the various tables of the relational database, as follows:
+
+```python
+query  = 'SELECT * FROM player_season \
+            JOIN player_info \
+                USING (player_id) \
+            JOIN season \
+                USING (season_id) \
+            JOIN team_info \
+                USING (player_season_id) \
+            JOIN general_stats \
+                USING (player_season_id) \
+            JOIN offensive_stats \
+                USING (player_season_id) \
+            JOIN defensive_stats \
+                USING (player_season_id) \
+            JOIN foul_stats \
+                USING (player_season_id)'
+
+mycursor.execute(query)
+```
+
+Following this, the dataframe is manipulated using the `pandas` library, alongside SciKit's `LabelEncoder` method to convert categorical data to numerical data for the machine learning model.
+
+[**`grid_search.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/grid_search.py) is responsible for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
+
+In practice, the grid search algorithm would take a substantial amount of time to complete, thus parallel processing is necessary to accomplish the feat in a reasonable amount of time. This entails breaking the script down into sub-scripts that run concurrently, thus reducing the time complexity. The results of the algorithm are given in [`results.txt`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/results.txt).
+
+[**`implement.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/implement.py) is responsible for developing the appropriate neural network and evaluating the model by plotting the results, specifically the average R2 value across multiple trials (with randomization).
+
+for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
+
+
+STILL TO FINISH!!
+
+
+#### Visualizations (Reports & Dashboards)
+
+Using a SQL library for R, alongside the front-end web application, a report/dashboard is built using visualization tools to provide meaningful insights into the data. This involves creating animated plots (bar charts) to showcase trends and patterns. The R script for this enhancement is [**`premier_league.R`**]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R"), and it's contents are reviewed as follows:
+
+The `tidyverse`, `gganimate`, `magick`, and `RMySQL` libraries are used to create animated plots, with proper formatting. These plots rank various attributes across seasons, with respect to the proposed questions. The database connection is relatively standard, as follows:
+
+```r
+database <- dbConnect(MySQL(), user = "root", password = "password", dbname = "premier_league", host = "localhost")
+```
+
+Following querying of the database, the data is sorted and ranked according to a specific group (typically the season/year) and characteristic, similar to the following:
+
+```r
+ranked_data <- data %>%
+    group_by(Season) %>%
+    arrange(Season, desc(`Characteristic`)) %>%
+    mutate(Rank = as.double(1:n()),
+            Season = factor(Season)) %>%
+    filter(Rank <= 10)
+```
+
+Next, a simple horizontal bar chart is created, utilizing the `geom_col` and `geom_text` attributes to add information.
+
+```r
+ranked_data_bar_plot <- ranked_data %>%
+    ggplot() +
+    geom_col(aes(x = Rank, y = `Characteristic`, fill = factor(`Player ID` %% 4), group = `Player ID`), 
+            width = 0.8, alpha = 0.8) +
+    geom_text(aes(x = Rank, y = -VALUE, label = Player, group = `Player ID`),
+                hjust = 1, size = 4, color = "#000000", family = "serif") +
+    geom_text(aes(x = Rank, y = `Characteristic` - VALUE, label = paste0("Aspect: ", Aspect), group = `Player ID`),
+                hjust = 1, size = 4, color = "#000000", family = "serif") +
+    geom_text(aes(x = Rank, y = `Characteristic` + VALUE, label = paste0("Aspect: ", Aspect), group = `Player ID`),
+                hjust = 0, size = 4, color = "#000000", family = "serif") +
+    scale_fill_brewer(palette = "Set1") +
+    scale_x_reverse() +
+    scale_y_continuous(limits = c(-VALUE, VALUE)) +
+    coord_flip(clip = "off") +
+    labs(title = "Premier League - Top 10 ______", 
+        subtitle = "{closest_state}") +
+    theme_minimal() +
+    theme(legend.position = "none")
+```
+
+The theme, including the titles, labels, and legend, is customized to make the plot look professional.
+
+```r
+ranked_data_final_bar_plot <- ranked_data_bar_plot +
+    theme(panel.background = element_rect(fill = "#FFFFFF", color = "#FFFFFF"),
+        plot.background = element_rect(fill = "#FFFFFF", color = "#FFFFFF"),
+        panel.grid = element_blank(),
+        #
+        title = element_text(color = "#000000", size = 10, family = "serif"),
+        axis.title = element_blank(),
+        axis.text = element_blank(),
+        #
+        axis.line.x = element_line(color = "#000000", size = 1),
+        axis.line.y = element_blank(),
+        axis.ticks = element_blank())
+```
+
+Finally, a transition is added to create the animation between 'states' (seasons/years).
+
+```r
+animation_ <- ranked_data_final_bar_plot +
+    transition_states(Season, transition_length = 2, state_length = 1) +
+    enter_fly(x_loc = -20, y_loc = VALUE) +
+    exit_fly(x_loc = -20, y_loc = VALUE)
+
+animate(animation, duration = 15, fps = 25)
+anim_save("animation.gif")
+```
+
+Unfortunately, most of the characteristics of the plot require hand-setting, indicating there is a significant amount of trial-and-error associated with creating professional animations from scratch. While the final outputs are certainly visually appealing, using a different method/tool may prove effective in the future.
+
+The animations/visualizations for the queries are provided [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4) and on the front-end web application. Thus, they will not be displayed again on this page.
+
+---
+
+_Open Source:_ For this project, the aim is to allow the database to be manipulated by individuals, inspiring further exploration as opposed to privacy. There is no harm of integrity with the database, as the original copy is not subject to modification. This is the idea of open-source software.
