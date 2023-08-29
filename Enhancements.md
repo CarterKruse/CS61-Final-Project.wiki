@@ -49,7 +49,7 @@ The login page for the front-end web application is displayed as follows:
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="600px"/>
 </p>
 
-The **`login.php`** script properly accounts for SQL injections, demonstrated as follows:
+The [**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) script properly accounts for SQL injections, demonstrated as follows:
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="600px"/>
 </p>
