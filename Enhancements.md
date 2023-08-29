@@ -1,10 +1,10 @@
 #### Front-End & User Authentication / Authorization
 
-The front-end web application contains a simple "client" that allows users to interact with the database, primarily viewing the results of the _R_ visualizations/animations produced for the proposed queries. This "client" is hosted on `localhost`, which requires the set-up described on the the [Home](https://github.com/CarterKruse/CS61-Final-Project/wiki) page. The web application is primarily built using simple PHP, HTML, and CSS, though further implementation would involve using server-side PHP and client-side JavaScript to allow for querying/manipulation of the database.
+The front-end web application contains a simple "client" that allows users to interact with the database, primarily viewing the results of the _R_ visualizations/animations produced for the proposed queries. This "client" is hosted on `localhost`, which requires the set-up described on the the [home](https://github.com/CarterKruse/CS61-Final-Project/wiki) page. The web application is primarily built using simple PHP, HTML, and CSS, though further implementation would involve using server-side PHP and client-side JavaScript to allow for querying / manipulation of the database.
 
 The following files are relevant:
 
-[**`db_conn.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/db_conn.php) is responsible for the connection to the MySQL database, which is attempted with the following code:
+[**`db_conn.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/db_conn.php) is responsible for the connection to the MySQL database, which is done with the following code:
 
 ```php
 try {
@@ -22,7 +22,7 @@ if (isset($_SESSION['id']) && isset($_SESSION['username']))
 
 The home page for the front-end web application is displayed as follows:
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="800px"/>
 </p>
 
 [**`index.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/index.php) holds the HTML content for the login page, which is the default. The `POST` method is used to submit the username and password. If there is an error with the input (either username or password), the following code handles it:
@@ -46,16 +46,16 @@ function validate($data) {
 
 The login page for the front-end web application is displayed as follows:
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="800px"/>
 </p>
 
 The [**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) script properly accounts for SQL injections, demonstrated as follows:
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="800px"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="800px"/>
 </p>
 
 [**`logout.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/logout.php) is responsible for logging an individual out of the front-end web application.
@@ -148,11 +148,11 @@ In practice, the grid search algorithm would take a substantial amount of time t
 for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_1.png" alt="sql injection query" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_1.png" alt="sql injection query" width="800px"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_2.png" alt="sql injection query" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_2.png" alt="sql injection query" width="800px"/>
 </p>
 
 
