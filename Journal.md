@@ -46,3 +46,42 @@ _The aim is to show that the documentation is not only correct and complete, but
 
 **Next Steps**
 - Implement AWS to allow the server to run from an EC2 (Apache) instance, using MariaDB as the RDS for the database.
+
+---
+
+In implementing this project, you may encounter the following issues:
+
+**Data Collection & Cleaning**
+- If data imports are failing, check for inconsistencies in source format, encoding, delimiters, etc.
+- Look for missing, incorrect, or duplicated data and decide how to handle these cases.
+- Standardize team, player, and other IDs that are used to join tables.
+- Check for outliers or invalid values that need addressing.
+
+**Database Creation**
+- If database schema SQL scripts fail, check syntax, naming conventions, data types.
+- Confirm primary keys, foreign keys, and relationships are defined correctly in ERD.
+- Test inserts and selects on a subset before full import.
+
+**Querying**
+- Start with simple queries and build up to more complex multi-table joins.
+- Use aliases, subqueries, CTEs to simplify complex query logic.
+- If results seem incorrect, check join conditions, aggregations, filter criteria.
+- Optimize slow queries by adding indexes, analyzing execution plans.
+
+**Model Development**
+- Check target variable distribution and balance dataset if needed.
+- Try different model types and parameters to improve validation accuracy.
+- Tune hyperparameters with cross-validation to avoid overfitting.
+- Evaluate models on an unseen holdout test set.
+
+**Visualizations**
+- Choose appropriate chart types for each analysis question.
+- Check axes, labels, legends, color usage for misleading portrayals.
+- Use faceting, smoothing, zooming to clarify dense plots.
+- Set interactive options like hovering, panning, zooming.
+
+**Front-End**
+- If authentication fails, check credentials match backend.
+- Test frontend and backend interact smoothly end-to-end.
+- Improve load times by optimizing queries, caching data.
+- Check styling across browsers and devices.
