@@ -55,7 +55,7 @@ The **`login.php`** script properly accounts for SQL injections, demonstrated as
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_results.png" alt="sql injection query results" width="600px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="600px"/>
 </p>
 
 [**`logout.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/logout.php) is responsible for logging an individual out of the front-end web application.
