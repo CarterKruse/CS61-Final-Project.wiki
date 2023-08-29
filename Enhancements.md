@@ -96,7 +96,7 @@ To provide the database with data analytics, various capabilities in _R_ are eas
 
 A machine learning model (in the form of a dense _neural network_) is implemented using Python to perform statistical analysis, data mining, and predictive modelling. This neural network (implemented using _Tensorflow_) is responsible for predicting player market values based on the other characteristics/aspects provided in the database.
 
-To learn _Tensorflow_ this (link](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing) to a series of Jupyter notebook files is informative. While the scope of this content goes beyond that of this project, it is an important resource to consider for machine learning models.
+To learn _Tensorflow_ this [link](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing) to a series of Jupyter notebook files is informative. While the scope of this content goes beyond that of this project, it is an important resource to consider for machine learning models.
 
 In predicting Premier League players' market values according to the statistics presented in the database, the following files are relevant:
 
