@@ -1,3 +1,5 @@
+#### Journal
+
 _The aim is to show that the documentation is not only correct and complete, but thorough and well-organized, highlighting a further level of detail._
 
 **August 22nd, 2023 (Planning):**
@@ -37,6 +39,8 @@ _The aim is to show that the documentation is not only correct and complete, but
 - Continuously improve the data analytics capabilities by adding more complex analysis techniques and visualizations based on user feedback and needs.
 - Fine-tune the neural network model and explore other machine learning algorithms to improve the accuracy of market value predictions.
 
+---
+
 #### Enhancements
 The following enhancements were not integrated into this project, given the specific reasons.
 
@@ -45,6 +49,8 @@ The following enhancements were not integrated into this project, given the spec
 **Performance Optimization**: There is not much reason to analyze and optimize the database's performance, as the data set is relatively small. Thus, the database's performance is already optimized to a relatively high extent. Indexing strategies are already used to ensure optimal query performance, and the normalization is set to 3rd normal form to eliminate redundancies.
 
 **Geospatial Data**: There is not much reason to incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries, particularly considering that the database is designed to allow for Premier League soccer player statistics to be represented. Thus, the data is mainly dependent on the player, rather than the nation they are from or the squad/club they play for.
+
+---
 
 #### Reflection
 Building a database with the goal of learning from the data is a multifaceted and dynamic process that requires careful planning, meticulous execution, and an analytical approach. As I embarked on this journey, I quickly realized that the success of the endeavor hinged on the quality, relevance, and comprehensiveness of the data collected. Every step, from defining the scope and objectives of the database to selecting appropriate data sources, and finally to structuring and populating the database, demanded attention to detail.
