@@ -1,14 +1,3 @@
-#### Enhancements
-The following enhancements were not integrated into this project, given the specific reasons.
-
-**Automation**: There is not much reason to include automation by implementing automation tasks, as the data does not change from year to year. Thus, scheduled backups, data cleanup, and sending notifications based on certain conditions are not applicable in this case, as the data remains consistent.
-
-**Performance Optimization**: There is not much reason to analyze and optimize the database's performance, as the data set is relatively small. Thus, the database's performance is already optimized to a relatively high extent. Indexing strategies are already used to ensure optimal query performance, and the normalization is set to 3rd normal form to eliminate redundancies.
-
-**Geospatial Data**: There is not much reason to incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries, particularly considering that the database is designed to allow for Premier League soccer player statistics to be represented. Thus, the data is mainly dependent on the player, rather than the nation they are from or the squad/club they play for.
-
----
-
 #### Reflection
 Building a database with the goal of learning from the data is a multifaceted and dynamic process that requires careful planning, meticulous execution, and an analytical approach. As I embarked on this journey, I quickly realized that the success of the endeavor hinged on the quality, relevance, and comprehensiveness of the data collected. Every step, from defining the scope and objectives of the database to selecting appropriate data sources, and finally to structuring and populating the database, demanded attention to detail.
 
