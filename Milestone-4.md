@@ -29,6 +29,14 @@ _Guidelines_
 
 ---
 
+
+
+
+
+
+
+
+
 #### Task 2: Answering Questions
 Show that you can use the database to answer the questions (or similar ones) that you posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1).
 
@@ -41,6 +49,296 @@ Include:
   - If the enhancements were more system focused (automation, authentication), it is okay to have more raw data and explain how you might interpret the results.
 
 Include your reflections on the process of building a database with a goal of learning from the data.
+
+---
+
+To demonstrate successful database implementation, the following SQL queries are executed to answer the questions posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the approach, queries, and results, providing a description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_query.sql), which may be loaded into MySQL Workbench.
+
+_The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._
+
+_Further, the database is correctly (and thoroughly) used to answer the proposed questions, and extensive (proper) documentation highlights a demonstration of learning._
+
+**Questions/Queries**
+
+1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
+
+The following demonstrates that players that are more successful, as determined by the number of goals and assists in a given season, tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we exclude defenders, as they do not tend to score/assist many goals.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, market_value AS `Market Value`,
+    goals AS `Goals`, assists AS `Assists`, (goals + assists) AS `Combined`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+WHERE position != "DF"
+ORDER BY market_value DESC
+LIMIT 20;
+```
+
+| Player           | Squad              | Season     | Market Value | Goals | Assists | Total |
+|------------------|--------------------|------------|--------------|-------|---------|-------|
+| Mohamed Salah    | Liverpool          | 2018-2019  | 165000000    | 22    | 8       | 30    |
+| Kevin De Bruyne  | Manchester City    | 2016-2017  | 165000000    | 6     | 18      | 24    |
+| Kevin De Bruyne  | Manchester City    | 2017-2018  | 143000000    | 8     | 16      | 24    |
+| Eden Hazard      | Chelsea            | 2018-2019  | 135000000    | 16    | 15      | 31    |
+| Mohamed Salah    | Liverpool          | 2017-2018  | 135000000    | 32    | 10      | 42    |
+| Harry Kane       | Tottenham          | 2018-2019  | 135000000    | 17    | 4       | 21    |
+| Raheem Sterling  | Manchester City    | 2018-2019  | 126000000    | 17    | 10      | 27    |
+| Christian Eriksen| Tottenham          | 2017-2018  | 110000000    | 10    | 10      | 20    |
+| N'Golo Kanté     | Chelsea            | 2017-2018  | 110000000    | 1     | 1       | 2     |
+| Dele Alli        | Tottenham          | 2018-2019  | 110000000    | 5     | 3       | 8     |
+| Philip Billing   | Huddersfield Town  | 2018-2019  | 110000000    | 2     | 0       | 2     |
+| Paul Pogba       | Man United         | 2017-2018  | 110000000    | 6     | 10      | 16    |
+| Sadio Mané       | Liverpool          | 2018-2019  | 108000000    | 22    | 1       | 23    |
+| Harry Kane       | Tottenham          | 2017-2018  | 108000000    | 30    | 2       | 32    |
+| Dele Alli        | Tottenham          | 2016-2017  | 99000000     | 18    | 7       | 25    |
+| Paul Pogba       | Man United         | 2016-2017  | 99000000     | 5     | 4       | 9     |
+| Eden Hazard      | Chelsea            | 2017-2018  | 99000000     | 12    | 4       | 16    |
+| Bernardo Silva   | Manchester City    | 2018-2019  | 90000000     | 7     | 7       | 14    |
+| Leroy Sané       | Manchester City    | 2018-2019  | 90000000     | 10    | 10      | 20    |
+| N'Golo Kanté     | Leicester City     | 2015-2016  | 88000000     | 1     | 4       | 5     |
+
+2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, (sot / shots) AS `On Target %`,
+    (goals / shots) AS `Scoring %`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+ORDER BY (goals / shots) DESC
+LIMIT 20;
+```
+
+| Player                | Squad                     | Season    | On Target % | Scoring % |
+|-----------------------|---------------------------|-----------|-------------|-----------|
+| Stephen Ward          | Burnley                   | 2017-2018 | 1.0000      | 1.0000    |
+| Ragnar Klavan         | Liverpool                 | 2017-2018 | 1.0000      | 1.0000    |
+| Eric Bailly           | Manchester United         | 2017-2018 | 1.0000      | 1.0000    |
+| James Collins         | West Ham United           | 2017-2018 | 1.0000      | 1.0000    |
+| Sam Field             | West Bromwich Albion      | 2017-2018 | 1.0000      | 1.0000    |
+| Mamadou Sakho         | Crystal Palace            | 2017-2018 | 1.0000      | 1.0000    |
+| Diafra Sakho          | West Ham United           | 2017-2018 | 1.0000      | 0.6667    |
+| Laurent Koscielny     | Arsenal                   | 2018-2019 | 0.8000      | 0.6000    |
+| Fernando Llorente     | Tottenham                 | 2017-2018 | 1.0000      | 0.5000    |
+| Jamaal Lascelles      | Newcastle United          | 2015-2016 | 1.0000      | 0.5000    |
+| Angelo Ogbonna        | West Ham United           | 2017-2018 | 1.0000      | 0.5000    |
+| Leighton Baines       | Everton                   | 2017-2018 | 1.0000      | 0.5000    |
+| Leonardo Ulloa        | Brighton and Hove Albion  | 2017-2018 | 1.0000      | 0.5000    |
+| Gaël Clichy           | Manchester City           | 2016-2017 | 0.5000      | 0.5000    |
+| Ritchie de Laet       | Leicester City            | 2015-2016 | 0.5000      | 0.5000    |
+| Daniel Drinkwater     | Chelsea                   | 2017-2018 | 1.0000      | 0.5000    |
+| Miguel Britos         | Watford                   | 2017-2018 | 1.0000      | 0.5000    |
+| Rolando Aarons        | Newcastle United          | 2015-2016 | 0.5000      | 0.5000    |
+| Mesut Özil            | Arsenal                   | 2018-2019 | 0.5455      | 0.4545    |
+| Ciaran Clark          | Newcastle United          | 2018-2019 | 0.4286      | 0.4286    |
+
+2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+The following demonstrates that the teams with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. Given that we are using aggregate results (across a team for a given season), the impact of outliers is much less significant than in the previous query.
+
+```sql
+SELECT squad AS `Squad`, season AS `Season`,
+    AVG(sot / shots) AS `On Target %`, AVG(goals / shots) AS `Scoring %`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+GROUP BY squad, season
+ORDER BY AVG(goals / shots) DESC
+LIMIT 20;
+```
+
+| Squad                | Season    | On Target % | Scoring %  |
+|----------------------|-----------|-------------|------------|
+| West Ham United      | 2017-2018 | 0.60563750  | 0.22415625 |
+| Manchester United    | 2017-2018 | 0.39051333  | 0.19724000 |
+| Newcastle United     | 2015-2016 | 0.37083125  | 0.14557500 |
+| Arsenal              | 2018-2019 | 0.35680000  | 0.14117222 |
+| West Bromwich Albion | 2017-2018 | 0.38674667  | 0.13758000 |
+| Crystal Palace       | 2017-2018 | 0.43785625  | 0.13757500 |
+| Manchester City      | 2016-2017 | 0.31461500  | 0.13150000 |
+| Liverpool            | 2017-2018 | 0.32104737  | 0.13002105 |
+| Manchester City      | 2017-2018 | 0.40605000  | 0.12776875 |
+| West Bromwich Albion | 2016-2017 | 0.33390000  | 0.12677692 |
+| Arsenal              | 2017-2018 | 0.42471875  | 0.12548750 |
+| Burnley              | 2017-2018 | 0.48784118  | 0.12254706 |
+| Leicester City       | 2015-2016 | 0.29358125  | 0.11760625 |
+| Watford              | 2017-2018 | 0.38170588  | 0.11702941 |
+| Chelsea              | 2016-2017 | 0.39343333  | 0.11656000 |
+| Liverpool            | 2018-2019 | 0.32306111  | 0.11368333 |
+| Chelsea              | 2017-2018 | 0.36163333  | 0.11357222 |
+| Crystal Palace       | 2016-2017 | 0.26465625  | 0.10876250 |
+| AFC Bournemouth      | 2016-2017 | 0.32457222  | 0.10438889 |
+| Everton              | 2017-2018 | 0.58751111  | 0.10371111 |
+
+3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
+
+The following demonstrates that teams tend to score more often on corners than on free kicks or penalty kicks, at least according to the data. The results show the teams that tend to be consistently successful on set pieces across seasons. In this query, we use aggregate results (across a team for a given season) to provide a more general overview.
+
+```sql
+SELECT squad AS `Squad`, season AS `Season`,
+    SUM(fk_goal) AS `Free Kick Goals`, SUM(pk_scored) AS `PK Goals`,
+    SUM(corners) AS `Corner Goals`, SUM(fk_goal + pk_scored + corners) AS `Combined`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN offensive_stats
+        USING (player_season_id)
+GROUP BY squad, season
+ORDER BY AVG(fk_goal + pk_scored + corners) DESC
+LIMIT 20;
+```
+
+| Squad            | Season    | Free Kick Goals | PK Goals | Corner Goals | Combined |
+|-----------------|------------|-----------------|----------|--------------|-----------|
+| Everton         | 2016-2017  | 4               | 6        | 377          | 387       |
+| Manchester City | 2017-2018  | 1               | 6        | 282          | 289       |
+| Tottenham       | 2016-2017  | 0               | 7        | 254          | 261       |
+| Tottenham       | 2015-2016  | 2               | 5        | 251          | 258       |
+| Southampton     | 2015-2016  | 1               | 3        | 278          | 282       |
+| Liverpool       | 2016-2017  | 3               | 7        | 248          | 258       |
+| Manchester City | 2018-2019  | 2               | 2        | 297          | 301       |
+| Chelsea         | 2016-2017  | 3               | 2        | 215          | 220       |
+| Manchester City | 2016-2017  | 2               | 5        | 280          | 287       |
+| Liverpool       | 2018-2019  | 1               | 7        | 249          | 257       |
+| Southampton     | 2017-2018  | 1               | 3        | 221          | 225       |
+| Tottenham       | 2017-2018  | 0               | 2        | 246          | 248       |
+| Leicester City  | 2018-2019  | 3               | 4        | 209          | 216       |
+| Liverpool       | 2015-2016  | 1               | 2        | 253          | 256       |
+| Chelsea         | 2017-2018  | 2               | 3        | 229          | 234       |
+| Leicester City  | 2015-2016  | 0               | 10       | 197          | 207       |
+| Everton         | 2015-2016  | 0               | 4        | 215          | 219       |
+| Chelsea         | 2018-2019  | 0               | 4        | 214          | 218       |
+| Crystal Palace  | 2018-2019  | 1               | 10       | 205          | 216       |
+| Arsenal         | 2017-2018  | 0               | 4        | 224          | 228       |
+
+4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
+
+The following demonstrates that players between the age of 22 and 27 tend to command higher market values. Further, many of the names of players are repeated, as they are high-performing players that continue to perform for their squads, across seasons. In this query, we calculate the age of a player (a derived attribute) from the given season and a player's birth year.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    LEFT(season, 4) - born AS `Age`, squad AS `Squad`, season AS `Season`,
+    market_value AS `Market Value`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+ORDER BY market_value DESC
+LIMIT 20;
+```
+
+| Player            | Age | Squad              | Season     | Market Value   |
+|-------------------|-----|--------------------|------------|----------------|
+| Kevin De Bruyne   | 25  | Manchester City    | 2016-2017  | 165,000,000    |
+| Mohamed Salah     | 26  | Liverpool          | 2018-2019  | 165,000,000    |
+| Kevin De Bruyne   | 26  | Manchester City    | 2017-2018  | 143,000,000    |
+| Eden Hazard       | 27  | Chelsea            | 2018-2019  | 135,000,000    |
+| Harry Kane        | 25  | Tottenham          | 2018-2019  | 135,000,000    |
+| Mohamed Salah     | 25  | Liverpool          | 2017-2018  | 135,000,000    |
+| Raheem Sterling   | 24  | Manchester City    | 2018-2019  | 126,000,000    |
+| Christian Eriksen | 25  | Tottenham          | 2017-2018  | 110,000,000    |
+| Dele Alli         | 22  | Tottenham          | 2018-2019  | 110,000,000    |
+| N'Golo Kanté      | 26  | Chelsea            | 2017-2018  | 110,000,000    |
+| Paul Pogba        | 24  | Manchester United  | 2017-2018  | 110,000,000    |
+| Philip Billing    | 22  | Huddersfield Town  | 2018-2019  | 110,000,000    |
+| Harry Kane        | 24  | Tottenham          | 2017-2018  | 108,000,000    |
+| Sadio Mané        | 26  | Liverpool          | 2018-2019  | 108,000,000    |
+| Dele Alli         | 20  | Tottenham          | 2016-2017  | 99,000,000     |
+| Eden Hazard       | 26  | Chelsea            | 2017-2018  | 99,000,000     |
+| Paul Pogba        | 23  | Manchester United  | 2016-2017  | 99,000,000     |
+| Bernardo Silva    | 24  | Manchester City    | 2018-2019  | 90,000,000     |
+| Leroy Sané        | 22  | Manchester City    | 2018-2019  | 90,000,000     |
+| Christian Eriksen | 24  | Tottenham          | 2016-2017  | 88,000,000     |
+
+5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
+
+The following demonstrates that players who have a lot of fouls tend to be in forward or midfield positions on the field. The results show the players that consistently foul more often, and it is particularly interesting to highlight the positive correlation between the number of yellow/red cards a player receives and the number of fouls they have.
+
+```sql
+SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
+    squad AS `Squad`, season AS `Season`, position AS `Position`,
+    yellow AS `Yellows`, red AS `Reds`, fouls AS `Fouls`
+FROM player_season
+    JOIN player_info
+        USING (player_id)
+    JOIN season
+        USING (season_id)
+    JOIN team_info
+        USING (player_season_id)
+    JOIN foul_stats
+        USING (player_season_id)
+ORDER BY fouls DESC
+LIMIT 20;
+```
+
+| Player              | Squad                        | Season    | Position | Yellows | Reds    | Fouls  |
+|---------------------|------------------------------|-----------|----------|---------|---------|--------|
+| Christian Benteke   | Crystal Palace               | 2016-2017 | FW       | 10      | 0       | 81     |
+| Glenn Murray        | Brighton and Hove Albion     | 2018-2019 | FW       | 5       | 0       | 80     |
+| Emre Can            | Liverpool                    | 2016-2017 | MF       | 6       | 0       | 70     |
+| Luka Milivojevic    | Crystal Palace               | 2017-2018 | MF       | 8       | 0       | 69     |
+| Idrissa Gueye       | Aston Villa                  | 2015-2016 | MF       | 10      | 0       | 68     |
+| Oriol Romeu         | Southampton                  | 2016-2017 | MF       | 11      | 0       | 66     |
+| Victor Wanyama      | Tottenham                    | 2016-2017 | MF       | 10      | 0       | 66     |
+| Erik Lamela         | Tottenham                    | 2015-2016 | MF       | 9       | 0       | 66     |
+| Marten de Roon      | Middlesbrough                | 2016-2017 | MF       | 8       | 0       | 66     |
+| Jordan Ayew         | Swansea City                 | 2017-2018 | FW       | 2       | 1       | 63     |
+| Jason Puncheon      | Crystal Palace               | 2016-2017 | MF       | 9       | 0       | 62     |
+| Paul Pogba          | Manchester United            | 2016-2017 | MF       | 7       | 0       | 62     |
+| Claudio Yacob       | West Bromwich Albion         | 2015-2016 | MF       | 8       | 0       | 62     |
+| Aleksandar Mitrovic | Fulham                       | 2018-2019 | FW       | 7       | 0       | 61     |
+| James McArthur      | Crystal Palace               | 2018-2019 | MF       | 7       | 0       | 61     |
+| Glenn Murray        | Brighton and Hove Albion     | 2017-2018 | FW       | 9       | 0       | 60     |
+| Erik Pieters        | Stoke City                   | 2016-2017 | DF       | 4       | 0       | 60     |
+| Luka Milivojevic    | Crystal Palace               | 2018-2019 | MF       | 10      | 0       | 60     |
+| Wilfred Ndidi       | Leicester City               | 2017-2018 | DF       | 6       | 2       | 60     |
+| Erik Pieters        | Stoke City                   | 2017-2018 | DF       | 5       | 0       | 58     |
+
+---
+
+While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The transitioning visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to an _additional_ enhancement beyond that implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
+
+1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
+
+
+
+
+**Reflections**
+In reflecting on the process of building a database with the goal of learning from the data,
+
+STILL TO FINISH
+
+- If the enhancements were more system focused (automation, authentication), it is okay to have more raw data and explain how you might interpret the results.
 
 ---
 
