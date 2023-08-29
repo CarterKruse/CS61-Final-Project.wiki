@@ -29,6 +29,57 @@ _Guidelines_
 
 ---
 
+_The aim is to create enhancements that are excellent and demonstrate significant effort and a high level of sophistication. In this sense, the enhancements meet the expectations of the assignment, including implementation and documentation, while demonstrating a further level of complexity/understanding through the sophistication and detail.
+
+With a database established, exploration of the integration of various additional features of interest was impending. Please see the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal-&-Reflection) for a reflection on why certain enhancements were _not_ implemented.
+
+For this project, the following enhancements were implemented:
+
+**Front End**: A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
+
+**Data Analytics**: Data analytic capabilities are integrated using an SQL library for R, which allows for analysis and visualization. Further, Python is used to perform statistical analysis, data mining, and predictive modeling, specifically by implementing a neural network (machine learning model) that predicts player market values based on other characteristics/aspects in the database.
+
+**Visualizations (Reports & Dashboards)**: Using a SQL library for R, alongside the front-end web application, a report/dashboard was built using visualization tools to provide meaningful insights into the data. This involved generating animated plots (bar charts) to showcase trends and patterns.
+
+**User Authentication & Authorization**:
+
+---
+
+User Authentication and Authorization: Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions
+
+There is not much reason to include user authentication and authorization, as we aim for the database to be manipulated by individuals, so that they can play around with it as much as they want to. In other words, there is no harm of integrity with the database, as we already have an original copy that is not able to be modified. This is the idea of open-source software.
+
+A user authentication and authorization system to control access to the database would only limit the abilities of querying/modifying the database on this local computer. Thus, creating user roles, securing "sensistive" data, and managing user permissions would only serve to create confusion on this local computer, depending on the access control. Ideally, the person operating the local computer would simply not make a mistake, and only operate on the data they aim to.
+
+---
+
+
+These can include but are not limited to:
+
+- **Data Analytics**: Add data analytics capabilities by integrating SQL libraries or tools like R or Python to perform statistical analysis, data mining, or predictive modeling on the database.
+- **User Authentication & Authorization**: Implement a user authentication and authorization system to control access to the database. This could involve creating user roles, securing sensitive data, and managing user permissions.
+- **Visualizations (Reports & Dashboards)**: Build reports and dashboards using visualization tools to provide meaningful insights into the data. This could involve generating charts, graphs, and tables to showcase trends and patterns.
+- **Automation**: Implement automation tasks, such as scheduled backups, data cleanup, or sending notifications based on certain conditions.
+- **Performance Optimization**: Analyze and optimize the database's performance. This could involve indexing strategies, query optimization, and normalization techniques.
+- **Geospatial Data**: If relevant, incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries.
+
+---
+
+_Guidelines_
+- You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
+  - Tutorials and other online resources are great and should be utilized - but make sure that your features are consistent with the effort expectation.
+- Document the process on the site. I recommend keeping a timeline/journal of your progress. Not only does this demonstrate the work you put in, it also highlights the process and may be a good tool for "lessons learned".
+- Please cite all resources that are used on the project site. A references page, footnotes, or page specific endnotes are all fine - as long as references are included.
+- Document the enhancement. Create a page (or multiple) on the enhancement that details how it was implemented and how it works.
+  - Include screenshots of the enhancements on your site to demonstrate success.
+
+---
+
+
+
+
+
+
 
 
 
@@ -327,7 +378,7 @@ LIMIT 20;
 
 ---
 
-While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The transitioning visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to an _additional_ enhancement beyond that implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
+While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The transitioning visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to the enhancement implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
 
 To create the visualizations, the R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R") was used. This script is responsible for creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The 'tidyverse', 'devtools', 'gganimate', 'magick', and 'RMySQL' packages are used for the proper formatting and animation.
 
