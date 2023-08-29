@@ -1,1 +1,5 @@
-Welcome to the CS61-Final-Project wiki!
+#### Project Description
+
+#### Key Features
+
+#### Installation / Set-Up
