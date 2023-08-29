@@ -16,6 +16,10 @@
 
 [Metrics](https://scikit-learn.org/stable/modules/classes.html#module-sklearn.metrics)
 
+**Tensorflow**
+[Main](https://www.tensorflow.org/)
+[Tutorial](https://www.youtube.com/watch?v=tPYj3fFJGjk)
+
 **Machine Learning**
 
 [RMSE vs. R Squared](https://www.statology.org/rmse-vs-r-squared/)
