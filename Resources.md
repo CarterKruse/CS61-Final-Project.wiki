@@ -30,6 +30,6 @@ The SciKit [Metrics](https://scikit-learn.org/stable/modules/classes.html#module
 
 Sometimes... mistakes are made. To undo a previous git commit, consider this [site](https://www.linode.com/docs/guides/how-to-undo-git-commit/) or this [site](https://devconnected.com/how-to-undo-last-git-commit/).
 
-**ChatGPT**
+**ChatGPT/Claude**
 
 Wow! This is actually a great resource for answering all of the silly questions you may think of! :)
