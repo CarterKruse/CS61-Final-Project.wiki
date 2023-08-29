@@ -335,6 +335,36 @@ While the questions and the results are provided in table format above, the foll
   <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_1.gif" />
 </p>
 
+2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+<p align="center">
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_2_1.gif" />
+</p>
+
+2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
+
+<p align="center">
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_2_2.gif" />
+</p>
+
+3) Which teams were most successful on set pieces (free kicks, corners, penalty kicks, etc)? Does this reflect the impact of specific players?
+
+<p align="center">
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_3.gif" />
+</p>
+
+4) Is there a relationship between a player's age and their market value? Are there outliers with respect to "success"?
+
+<p align="center">
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_4.gif" />
+</p>
+
+5) Is there a relationship between a player's fouls (including yellow/red cards) and their position on the field?
+
+<p align="center">
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/bar_animation_5.gif" />
+</p>
+
 **Reflections**
 In reflecting on the process of building a database with the goal of learning from the data,
 
