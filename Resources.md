@@ -20,6 +20,7 @@
 **Tensorflow**
 
 [Main](https://www.tensorflow.org/)
+[Basics](https://www.tensorflow.org/guide/basics)
 [Tutorial](https://www.youtube.com/watch?v=tPYj3fFJGjk)
 
 **Machine Learning**
