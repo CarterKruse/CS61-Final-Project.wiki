@@ -49,7 +49,7 @@ _The aim is to show that the documentation is not only correct and complete, but
 
 ---
 
-_ChatGPT/Claude_ - What are the potential issues someone may encounter in implementing this project from scratch?
+**ChatGPT/Claude - What are the potential issues someone may encounter in implementing this project from scratch?**
 
 **Data Collection & Cleaning**
 - If data imports are failing, check for inconsistencies in source format, encoding, delimiters, etc.
