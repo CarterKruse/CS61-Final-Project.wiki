@@ -31,9 +31,15 @@ _Guidelines_
 
 _The aim is to create enhancements that are excellent and demonstrate significant effort and a high level of sophistication. In this sense, the enhancements meet the expectations of the assignment, including implementation and documentation, while demonstrating a further level of complexity/understanding through the sophistication and detail._
 
-With a database established, exploration of the integration of various additional features of interest was impending. Please see the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal-&-Reflection#enhancements) for a reflection on why certain enhancements were _not_ implemented.
+With a database established, exploration of the integration of various additional features of interest was impending. For this project, the following enhancements were _not_ implemented, given specific reasons.
 
-For this project, the following enhancements were implemented:
+**Automation**: There is not much reason to include automation by implementing automation tasks, as the data does not change from year to year. Thus, scheduled backups, data cleanup, and sending notifications based on certain conditions are not applicable in this case, as the data remains consistent.
+
+**Performance Optimization**: There is not much reason to analyze and optimize the database's performance, as the data set is relatively small. Thus, the database's performance is already optimized to a relatively high extent. Indexing strategies are already used to ensure optimal query performance, and the normalization is set to 3rd normal form to eliminate redundancies.
+
+**Geospatial Data**: There is not much reason to incorporate geospatial data by integrating features like location-based searches, mapping, and geospatial queries, particularly considering that the database is designed to allow for Premier League soccer player statistics to be represented. Thus, the data is mainly dependent on the player, rather than the nation they are from or the squad/club they play for.
+
+For this project, the following enhancements were implemented.
 
 **Front End:** A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
 
