@@ -373,7 +373,7 @@ LIMIT 20;
 
 While the questions and the results are provided in table format above, the following visualizations highlight analytical conclusions from the results. The transitioning visual aspect of the following plots serves to draw in an audience and highlight trends over time (by season) for each of the various queries. (That is, the format of the results varies according to the enhancement implemented in [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1#task-1-database-features--enhancements)).
 
-To create the visualizations, the R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R") was used. This script is responsible for creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The 'tidyverse', 'devtools', 'gganimate', 'magick', and 'RMySQL' packages are used for the proper formatting and animation.
+To create the visualizations, the R script located [here]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R") was used. This script is responsible for creating the animated bar plots that rank various attributes across seasons, with respect to the proposed questions. The `tidyverse`, `devtools`, `gganimate`, `magick`, and `RMySQL` packages are used for the proper formatting and animation.
 
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
