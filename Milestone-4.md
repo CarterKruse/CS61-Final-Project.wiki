@@ -107,7 +107,7 @@ LIMIT 20;
 
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
-The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%.
+The following demonstrates that the players with the highest "scoring" percentage tend to be those that have the highest "on target" percentage. This naturally makes sense, though we must consider the impact of players that did not see much playing time in the respective seasons, and thus have a "scoring" percentage of 100%. To do so, we implement the condition that the number of shots taken in a given season must be greater than 10.
 
 ```sql
 SELECT CONCAT(player_first_name, player_last_name) AS `Player`,
