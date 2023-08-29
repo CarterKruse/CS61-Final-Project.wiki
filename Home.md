@@ -1,18 +1,19 @@
 #### Project Description/Overview
 
-**Journal:** Please see [Journal](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal).
+#### Table Of Contents
+[**Journal**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal)
 
-**Data Set Information:** Please see [Milestone 1: Data Set Research & Project Site](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1).
+[**Milestone 1: Data Set Research & Project Site**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1)
 
-**Database Design:** Please see [Milestone 2: Database Design](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2).
+[**Milestone 2: Database Design**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2)
 
-**Database Implementation:** Please see [Milestone 3: Database Implementation](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-3).
+[**Milestone 3: Database Implementation**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-3)
 
-**Database Features/Enhancements:** Please see [Milestone 4: Database Features/Enhancements](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4).
+[**Milestone 4: Database Features/Enhancements**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4)
 
-**Reflection:** Please see [Reflection](https://github.com/CarterKruse/CS61-Final-Project/wiki/Reflection).
+[**Reflection**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Reflection)
 
-**Resources:** Please see [Resources](https://github.com/CarterKruse/CS61-Final-Project/wiki/Resources).
+[**Resources**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Resources)
 
 #### Key Features
 
