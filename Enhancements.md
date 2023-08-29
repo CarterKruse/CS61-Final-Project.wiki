@@ -147,6 +147,14 @@ In practice, the grid search algorithm would take a substantial amount of time t
 
 for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
 
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_1.png" alt="sql injection query" width="600px"/>
+</p>
+
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_2.png" alt="sql injection query" width="600px"/>
+</p>
+
 
 STILL TO FINISH!!
 
