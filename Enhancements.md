@@ -1,3 +1,5 @@
+WHY IS NOTHING UPLOADING?!?!
+
 #### Front End
 
 A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
