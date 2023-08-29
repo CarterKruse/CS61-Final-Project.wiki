@@ -14,7 +14,7 @@ Include the SQL file on your project site, along with embedded images/screenshot
 
 ---
 
-Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To implement the schema/structure of the database (DDL), MySQL Workbench is used. On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_ddl.sql), which may be loaded into MySQL Workbench. The database schema is manually created, using the appropriate SQL commands to create tables that match the ERD.
+Recall that the data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season. To implement the schema/structure of the database (DDL), MySQL Workbench is used. On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_ddl.sql), which may be loaded into MySQL Workbench. The database schema is manually created, using the appropriate SQL commands to create tables that match the ERD.
 
 The following is an image of the ERD for the database that identifies tables, column names, data types, and relationships.
 
@@ -67,9 +67,9 @@ Initially, the data set does not _appear_ to require modification prior to impor
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/excel_corrected.png" alt="excel corrected" width="700px"/>
 </p>
 
-The CSV file in this GitHub project (found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.csv)) reflects the updated file, which corrects for this issue.
+The CSV file in this GitHub project (found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/data/final_premier_league_data.csv)) reflects the updated file, which corrects for this issue.
 
-Further, to use MySQL Workbench's "Table Data Import Wizard", the data must to be converted to JSON format, due to an error. To convert the CSV file, the following [website](https://tableconvert.com/csv-to-json) may be used. The JSON file is provided [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_data.json).
+Further, to use MySQL Workbench's "Table Data Import Wizard", the data must to be converted to JSON format, due to an error. To convert the CSV file, the following [website](https://tableconvert.com/csv-to-json) may be used. The JSON file is provided [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/data/premier_league_data.json).
 
 Following this, any manipulation/transformation to the original data set may be accomplished following the import.
 
@@ -99,13 +99,13 @@ After the data is imported to MySQL, the columns/attributes from the table that 
 
 **Creation Of Tables**
 
-To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_insert.sql), which may be loaded into MySQL Workbench.
+To decompose the data into the appropriate tables after import, the appropriate steps were taken in MySQL Workbench, as outlined in [Milestone 2](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2). On this project site, the SQL file may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_insert.sql), which may be loaded into MySQL Workbench.
 
 _The SQL script provides comments explaining the data insertion into the database schema/tables. The aim is to show that the importing of the data (using MySQL Workbench) is appropriate and includes thorough detail on the process. In this sense, the SQL script and associated documentation meets the specified requirements and provides a successful approach and proper reflection, while highlighting a further level of complexity/understanding._
 
 ---
 
-Following the creation of the tables, those that are no longer relevant to be used in the database are deleted, namely the master `premier_league_data` table. NULL values are permitted in the relations/tables, except in the case where the attribute is a primary key, or referenced foreign key, as indicated by the Entity-Relationship Diagram (ERD) file. This may be found at the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_erd.mwb), providing direct access to the '.mwb' file, which may be loaded into MySQL Workbench.
+Following the creation of the tables, those that are no longer relevant to be used in the database are deleted, namely the master `premier_league_data` table. NULL values are permitted in the relations/tables, except in the case where the attribute is a primary key, or referenced foreign key, as indicated by the Entity-Relationship Diagram (ERD) file. This may be found at the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_erd.mwb), providing direct access to the '.mwb' file, which may be loaded into MySQL Workbench.
 
 ---
 
@@ -116,7 +116,7 @@ On the project site, document the query and the results. Provide a brief descrip
 
 ---
 
-To demonstrate a successful database implementation, the following SQL queries are executed to answer the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the queries and the results, providing a brief description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_query.sql), which may be loaded into MySQL Workbench.
+To demonstrate a successful database implementation, the following SQL queries are executed to answer the proposed questions from [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the queries and the results, providing a brief description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_query.sql), which may be loaded into MySQL Workbench.
 
 _The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._ 
 
