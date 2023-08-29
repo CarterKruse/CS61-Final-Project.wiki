@@ -365,12 +365,7 @@ While the questions and the results are provided in table format above, the foll
   <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_5.gif" />
 </p>
 
-**Reflections**
-In reflecting on the process of building a database with the goal of learning from the data,
-
-STILL TO FINISH
-
-- If the enhancements were more system focused (automation, authentication), it is okay to have more raw data and explain how you might interpret the results.
+Please see the the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal-&-Reflection) for a reflection on the process of building a database with the goal of learning from the data.
 
 ---
 
