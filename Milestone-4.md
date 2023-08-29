@@ -29,7 +29,7 @@ _Guidelines_
 
 ---
 
-_The aim is to create enhancements that are excellent and demonstrate significant effort and a high level of sophistication. In this sense, the enhancements meet the expectations of the assignment, including implementation and documentation, while demonstrating a further level of complexity/understanding through the sophistication and detail.
+_The aim is to create enhancements that are excellent and demonstrate significant effort and a high level of sophistication. In this sense, the enhancements meet the expectations of the assignment, including implementation and documentation, while demonstrating a further level of complexity/understanding through the sophistication and detail._
 
 With a database established, exploration of the integration of various additional features of interest was impending. Please see the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal-&-Reflection) for a reflection on why certain enhancements were _not_ implemented.
 
