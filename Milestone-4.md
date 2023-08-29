@@ -127,28 +127,28 @@ ORDER BY (goals / shots) DESC
 LIMIT 20;
 ```
 
-| Player                | Squad                     | Season    | On Target % | Scoring % |
-|-----------------------|---------------------------|-----------|-------------|-----------|
-| Stephen Ward          | Burnley                   | 2017-2018 | 1.0000      | 1.0000    |
-| Ragnar Klavan         | Liverpool                 | 2017-2018 | 1.0000      | 1.0000    |
-| Eric Bailly           | Manchester United         | 2017-2018 | 1.0000      | 1.0000    |
-| James Collins         | West Ham United           | 2017-2018 | 1.0000      | 1.0000    |
-| Sam Field             | West Bromwich Albion      | 2017-2018 | 1.0000      | 1.0000    |
-| Mamadou Sakho         | Crystal Palace            | 2017-2018 | 1.0000      | 1.0000    |
-| Diafra Sakho          | West Ham United           | 2017-2018 | 1.0000      | 0.6667    |
-| Laurent Koscielny     | Arsenal                   | 2018-2019 | 0.8000      | 0.6000    |
-| Fernando Llorente     | Tottenham                 | 2017-2018 | 1.0000      | 0.5000    |
-| Jamaal Lascelles      | Newcastle United          | 2015-2016 | 1.0000      | 0.5000    |
-| Angelo Ogbonna        | West Ham United           | 2017-2018 | 1.0000      | 0.5000    |
-| Leighton Baines       | Everton                   | 2017-2018 | 1.0000      | 0.5000    |
-| Leonardo Ulloa        | Brighton and Hove Albion  | 2017-2018 | 1.0000      | 0.5000    |
-| Gaël Clichy           | Manchester City           | 2016-2017 | 0.5000      | 0.5000    |
-| Ritchie de Laet       | Leicester City            | 2015-2016 | 0.5000      | 0.5000    |
-| Daniel Drinkwater     | Chelsea                   | 2017-2018 | 1.0000      | 0.5000    |
-| Miguel Britos         | Watford                   | 2017-2018 | 1.0000      | 0.5000    |
-| Rolando Aarons        | Newcastle United          | 2015-2016 | 0.5000      | 0.5000    |
-| Mesut Özil            | Arsenal                   | 2018-2019 | 0.5455      | 0.4545    |
-| Ciaran Clark          | Newcastle United          | 2018-2019 | 0.4286      | 0.4286    |
+| Player                   | Squad                 | Season    | On Target % | Scoring % |
+|--------------------------|-----------------------|-----------|-------------|-----------|
+| Mesut Özil               | Arsenal               | 2018-2019 | 0.5455      | 0.4545    |
+| Gareth McAuley           | West Bromwich Albion  | 2016-2017 | 0.4375      | 0.3750    |
+| Pierre-Emerick Aubameyang| Arsenal               | 2017-2018 | 0.6129      | 0.3226    |
+| Marcus Rashford          | Manchester United     | 2015-2016 | 0.5000      | 0.3125    |
+| Olivier Giroud           | Arsenal               | 2016-2017 | 0.5128      | 0.3077    |
+| Chris Smalling           | Manchester United     | 2017-2018 | 0.4615      | 0.3077    |
+| Mark Noble               | West Ham United       | 2018-2019 | 0.4706      | 0.2941    |
+| Cameron Borthwick-Jackson| Manchester United     | 2015-2016 | 0.4706      | 0.2941    |
+| Michy Batshuayi          | Chelsea               | 2016-2017 | 0.4706      | 0.2941    |
+| Gabriel Jesus            | Manchester City       | 2016-2017 | 0.5417      | 0.2917    |
+| Fernando Llorente        | Swansea City          | 2016-2017 | 0.5000      | 0.2885    |
+| Kelechi Iheanacho        | Manchester City       | 2015-2016 | 0.4286      | 0.2857    |
+| Benik Afobe              | AFC Bournemouth       | 2015-2016 | 0.0000      | 0.2857    |
+| Jamie Vardy              | Leicester City        | 2017-2018 | 0.4930      | 0.2817    |
+| Aaron Lennon             | Everton               | 2015-2016 | 0.6111      | 0.2778    |
+| Chicharito               | West Ham United       | 2017-2018 | 0.5517      | 0.2759    |
+| Mark Noble               | West Ham United       | 2017-2018 | 0.4000      | 0.2667    |
+| Harry Kane               | Tottenham             | 2016-2017 | 0.5273      | 0.2636    |
+| Cenk Tosun               | Everton               | 2017-2018 | 0.4211      | 0.2632    |
+| Anthony Martial          | Manchester United     | 2018-2019 | 0.5897      | 0.2564    |
 
 2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
