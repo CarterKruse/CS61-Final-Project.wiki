@@ -47,6 +47,11 @@ _Open Source:_ For this project, the aim is to allow the database to be manipula
 
 ---
 
+
+The link to the files used for learning Tensorflow may be found [here](https://drive.google.com/drive/folders/1lN8ccEpJn3S5vT7GVpQGTy076s6tms-V?usp=sharing).
+
+
+
 _Guidelines_
 - You should expect to spend at least 12 hours working on [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). A major portion of that is [Task 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#task-1-database-features--enhancements).
   - Tutorials and other online resources are great and should be utilized - but make sure that your features are consistent with the effort expectation.
