@@ -2,6 +2,7 @@
 
 A simple "client" allows users to interact with the database, primarily viewing the results of the other enhancements. Further implementation would involve querying of the database, utilizing server-side PHP and client side JavaScript for web applications.
 
+The "client" is hosted on `localhost`, which requires the set-up described on the [Home](https://github.com/CarterKruse/CS61-Final-Project/wiki) page. The client is based on PHP, which incorporates HTML (along with the relevant CSS).
 
 Create a simple HTML, CSS, and JS website to host the general overview of the data, along with the results.
 
@@ -9,17 +10,22 @@ Create a simple HTML, CSS, and JS website to host the general overview of the da
 
 Login Page
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="400px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="600px"/>
+</p>
+
+Home Page
+<p align="center">
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="600px"/>
 </p>
 
 SQL Injection Query
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="400px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="600px"/>
 </p>
 
 SQL Injection Query Result
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="400px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="600px"/>
 </p>
 
 #### Data Analytics
@@ -41,6 +47,12 @@ Creating the animated bar plots that rank various attributes across seasons, wit
 #### User Authentication & Authorization
 
 A user authentication and authorization system is implemented to control access to the database, specifically the front-end web application that allows for visualization of the data analytics. While this may be enhanced to involve creating user roles, securing sensitive data, and managing user permissions, there is not much reason to include this.
+
+The `home.php` page includes the following line of code, which is responsible for the user authorization:
+
+```php
+if (isset($_SESSION['id']) && isset($_SESSION['username']))
+```
 
 A PHP login page is implemented, which provides access to the data visualization given a username and password.
 
