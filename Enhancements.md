@@ -4,7 +4,7 @@ The front-end web application contains a simple "client" that allows users to in
 
 The following files are relevant:
 
-[**`db_conn.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/db_conn.php) is responsible for the connection to the MySQL database, which is done with the following code:
+[`db_conn.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/db_conn.php) is responsible for the connection to the MySQL database, which is done with the following code:
 
 ```php
 try {
