@@ -311,7 +311,7 @@ anim_save("animation.gif")
 
 Unfortunately, most of the characteristics of the plot require hand-setting, indicating there is a significant amount of trial-and-error associated with creating professional animations from scratch. While the final outputs are certainly visually appealing, using a different method/tool may prove effective in the future.
 
-The animations/visualizations for the queries are provided [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4) and on the front-end web application. Thus, they will not be displayed again on this page.
+The animations/visualizations for the queries are provided [here](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4#visualizations) and on the front-end web application. Thus, they will not be displayed again on this page.
 
 ---
 
