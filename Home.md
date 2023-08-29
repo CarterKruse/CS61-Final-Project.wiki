@@ -1,21 +1,28 @@
 #### Project Description/Overview
 
 #### Table Of Contents
-[**Journal**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal)
+1) [**Journal**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal)
 
-[**Milestone 1: Data Set Research & Project Site**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1)
+2) [**Milestone 1: Data Set Research & Project Site**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1)
 
-[**Milestone 2: Database Design**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2)
+3) [**Milestone 2: Database Design**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-2)
 
-[**Milestone 3: Database Implementation**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-3)
+4) [**Milestone 3: Database Implementation**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-3)
 
-[**Milestone 4: Database Features/Enhancements**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4)
+5) [**Milestone 4: Database Features/Enhancements**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-4)
 
-[**Reflection**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Reflection)
+6) [**Reflection**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Reflection)
 
-[**Resources**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Resources)
+7) [**Resources**](https://github.com/CarterKruse/CS61-Final-Project/wiki/Resources)
 
 #### Key Features
+
+**Terms:** Relational Database, Entity-Relationship Diagram, MySQL Workbench, Schema, Query
+**Data:** CSV, JSON
+**Languages:** Python, R, PHP, CSS, JavaScript
+**Libraries:** `tensorflow`, `pandas`, `numpy`, `matplotlib`, `sklearn`, `tidyverse`, `ggplot`, `gganimate`
+
+[Enhancements](https://github.com/CarterKruse/CS61-Final-Project/wiki/Enhancements)
 
 #### Installation / Set-Up
 
