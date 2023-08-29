@@ -6,7 +6,7 @@ _The aim is to show that the documentation is not only correct and complete, but
 
 **August 23rd, 2023 (Front-End Development)**
 - Set up the development environment for the front-end using HTML, CSS, JavaScript, and PHP.
-- Create a simple user interface for the client to interact with the database. This interface should allow users to view the results of different enhancements.
+- Create a simple user interface for the client to interact with the database. This interface should allow users to view the results of different enhancements (namely visualizations).
 - Implement basic navigation and layout for the client application.
 
 **August 24th, 2023 (Data Analytics Integration)**
@@ -36,3 +36,13 @@ _The aim is to show that the documentation is not only correct and complete, but
 - Further enhance the user authentication and authorization system to include more advanced features such as managing user permissions and securing sensitive data.
 - Continuously improve the data analytics capabilities by adding more complex analysis techniques and visualizations based on user feedback and needs.
 - Fine-tune the neural network model and explore other machine learning algorithms to improve the accuracy of market value predictions.
+
+---
+
+**Troubleshooting**
+- The neural network model requires a significant amount of time to train/test, thus tuning the hyperparameters for optimal performance is costly.
+- The output from the neural network tends to be noisy and requires multiple iterations to determine the average R2 value.
+- The R script requires a significant amount of time to generate the plot animations, which must be hand-adjusted.
+
+**Next Steps**
+- Implement AWS to allow the server to run from an EC2 (Apache) instance, using MariaDB as the RDS for the database.
