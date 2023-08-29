@@ -332,13 +332,13 @@ While the questions and the results are provided in table format above, the foll
 1) Is there a relationship between a player's market value and their success, as determined by the number of goals and assists in a given season?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_1.gif" />
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_1.gif" width=300px/>
 </p>
 
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
 
 <p align="center">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_1.gif" />
+  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_1.gif"/>
 </p>
 
 2) Which teams had the highest "on target" percentage, and which had the highest "scoring" percentage?
