@@ -411,7 +411,7 @@ To create the visualizations, the R script located [here]("https://github.com/Ca
   <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_5.gif"/>
 </p>
 
-Please see the the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Journal-&-Reflection) for a reflection on the process of building a database with the goal of learning from the data.
+Please see the the following [link](https://github.com/CarterKruse/CS61-Final-Project/wiki/Reflection) for a reflection on the process of building a database with the goal of learning from the data.
 
 ---
 
