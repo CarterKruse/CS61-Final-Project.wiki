@@ -14,7 +14,7 @@ try {
 }
 ```
 
-[**`home.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/home.php) holds the main HTML content and determines the structure of the website. Access (user authorization) is determined according to whether or not the session ID and username are set, using the following code:
+[`home.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/home.php) holds the main HTML content and determines the structure of the website. Access (user authorization) is determined according to whether or not the session ID and username are set, using the following code:
 
 ```php
 if (isset($_SESSION['id']) && isset($_SESSION['username']))
@@ -25,7 +25,7 @@ The home page for the front-end web application is displayed as follows:
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/home.png" alt="home page" width="800px"/>
 </p>
 
-[**`index.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/index.php) holds the HTML content for the login page, which is the default. The `POST` method is used to submit the username and password. If there is an error with the input (either username or password), the following code handles it:
+[`index.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/index.php) holds the HTML content for the login page, which is the default. The `POST` method is used to submit the username and password. If there is an error with the input (either username or password), the following code handles it:
 
 ```php
 <?php if (isset($_GET['error'])) { ?>
@@ -33,7 +33,7 @@ The home page for the front-end web application is displayed as follows:
 <?php } ?>
 ```
 
-[**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) is responsible for logging an individual into the front-end web application. The `validate()` function is used to clean up the username and password entries, as follows, while the rest of the code handles checking if the username and password are correct (user authentication).
+[`login.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) is responsible for logging an individual into the front-end web application. The `validate()` function is used to clean up the username and password entries, as follows, while the rest of the code handles checking if the username and password are correct (user authentication).
 
 ```php
 function validate($data) {
@@ -49,7 +49,7 @@ The login page for the front-end web application is displayed as follows:
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/login.png" alt="login page" width="800px"/>
 </p>
 
-The [**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) script properly accounts for SQL injections, demonstrated as follows:
+The [`login.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/login.php) script properly accounts for SQL injections, demonstrated as follows:
 <p align="center">
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query.png" alt="sql injection query" width="800px"/>
 </p>
@@ -58,7 +58,7 @@ The [**`login.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/mai
 <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/sql_injection_query_result.png" alt="sql injection query result" width="800px"/>
 </p>
 
-[**`logout.php`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/logout.php) is responsible for logging an individual out of the front-end web application.
+[`logout.php`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/logout.php) is responsible for logging an individual out of the front-end web application.
 
 ```php
 session_start();
@@ -66,13 +66,13 @@ session_unset();
 session_destroy();
 ```
 
-The following [video](https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/video.mov) demonstrates the use of the front-end web application, including login, data visualizations, and logout.
+The following [video](https://drive.google.com/file/d/1HRmRgOlkTm3NE-D_npTjfDrhG8LVP9ET/view?usp=sharing) demonstrates the use of the front-end web application, including login, data visualizations, and logout.
 
 ---
 
 As highlighted, a user authentication/authorization system is implemented to control access to the database, specifically the front-end web page that displays the visualization of the data analytics. While this may be enhanced to involve creating user roles, securing sensitive data, and managing user permissions, there is not much reason to include this.
 
-To create this user authentication/authorization system, the SQL database required modification, namely by creating a new table `users` with the following columns: `id`, `username`, `password`. This is accomplished in a separate SQL script from the previous implementations, specifically [**`premier_league_authentication.sql`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_authentication.sql).
+To create this user authentication/authorization system, the SQL database required modification, namely by creating a new table `users` with the following columns: `id`, `username`, `password`. This is accomplished in a separate SQL script from the previous implementations, specifically [`premier_league_authentication.sql`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_authentication.sql).
 
 The creation of the table and insertion of the data into the table is given as follows:
 
@@ -100,9 +100,9 @@ To learn _Tensorflow_ this (link](https://drive.google.com/drive/folders/1lN8ccE
 
 In predicting Premier League players' market values according to the statistics presented in the database, the following files are relevant:
 
-[**`neural_network.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/neural_network.py) acts as a wrapper class, providing a simple implementation of the various methods in this exploration.
+[`neural_network.py`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/neural_network.py) acts as a wrapper class, providing a simple implementation of the various methods in this exploration.
 
-[**`connect.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/connect.py) is responsible for the connection to the MySQL database, along with manipulation of the `pandas` dataframe. To connect, the following code is used:
+[`connect.py`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/connect.py) is responsible for the connection to the MySQL database, along with manipulation of the `pandas` dataframe. To connect, the following code is used:
 
 ```python
 mydb = mysql.connector.connect (
@@ -139,29 +139,106 @@ mycursor.execute(query)
 
 Following this, the dataframe is manipulated using the `pandas` library, alongside SciKit's `LabelEncoder` method to convert categorical data to numerical data for the machine learning model.
 
-[**`grid_search.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/grid_search.py) is responsible for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
+[`grid_search.py`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/grid_search.py) is responsible for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
 
 In practice, the grid search algorithm would take a substantial amount of time to complete, thus parallel processing is necessary to accomplish the feat in a reasonable amount of time. This entails breaking the script down into sub-scripts that run concurrently, thus reducing the time complexity. The results of the algorithm are given in [`results.txt`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/results.txt).
 
-[**`implement.py`**](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/implement.py) is responsible for developing the appropriate neural network and evaluating the model by plotting the results, specifically the average R2 value across multiple trials (with randomization).
+_Highlight: Even with sub-scripts that run concurrently, the process still took a significant amount of time, which is not to be taken lightly._
 
-for the hyperparameter tuning of the model, specifically determining the appropriate number of nodes in each of the three layers, along with the number of epochs.
+To determine the best hyperparameters to use for the neural network (machine learning model), we consider only those with an average R2 value of greater than 0.5. The consequences of this will be discussed in the next section.
+
+The implemented code is responsible for scaling and reshaping the training / testing data, as follows. (Using a test size of 0.2 indicates that 80% of the data is trained on, the other 20% is tested on, with randomization.)
+
+```python
+x_train, x_test, y_train, y_test = train_test_split(features, target, test_size = 0.2)
+
+scaler = StandardScaler()
+x_train_scaled = scaler.fit_transform(x_train)
+x_test_scaled = scaler.transform(x_test)
+
+y_train = y_train.values.reshape(-1, 1)
+y_test = y_test.values.reshape(-1, 1)
+```
+
+The model to use in this instance is rather simple, it is a sequential neural network with three dense layers, followed by a single dense layer of a single node (which determiens the output value for the prediction). The `adam` optimizer is used with default settings, while the loss function is set to be the mean squared error. Various testing results highlighted that a batch size of 16 (over 32) is appropriate.
+
+```python
+model = Sequential()
+
+model.add(Dense(nodes_layer_1, activation = 'relu', input_shape = (x_train_scaled.shape[1], )))
+model.add(Dense(nodes_layer_2, activation = 'relu'))
+model.add(Dense(nodes_layer_3, activation = 'relu'))
+
+model.add(Dense(1))
+
+model.compile(optimizer = 'adam', loss = 'mean_squared_error')
+model.fit(x_train_scaled, y_train, epochs = epochs, batch_size = 16, verbose = 0)
+
+predictions = model.predict(x_test_scaled)
+r2 = r2_score(y_test, predictions)
+R2_values.append(r2)
+```
+
+[`implement.py`](https://github.com/CarterKruse/CS61-Final-Project/blob/main/neural_network/implement.py) is responsible for developing the appropriate neural network and evaluating the model by plotting the results, specifically the average R2 value across multiple trials (with randomization).
+
+Typically, we follow the same structure as the algorithm implemented in the grid search algorithm, focusing on a specific set of parameters (in this case, the number of nodes at any given layer). As implied, the hyperparameters were chosen based on the grid search, this code simply runs the neural network for more iterations.
+
+Further, a dropout layer is implemented between each dense layer, to ensure independence in the significance of nodes across layers. This seems to have a slight increase in the accuracy of the results.
+
+```python
+x_train, x_test, y_train, y_test = train_test_split(features, target, test_size = 0.2)
+
+scaler = StandardScaler()
+x_train_scaled = scaler.fit_transform(x_train)
+x_test_scaled = scaler.transform(x_test)
+
+y_train = y_train.values.reshape(-1, 1)
+y_test = y_test.values.reshape(-1, 1)
+
+model = Sequential()
+
+model.add(Dense(nodes_layers[i][0], activation = 'relu', input_shape=(x_train_scaled.shape[1], )))
+model.add(Dropout(dropout_rate))
+model.add(Dense(nodes_layers[i][1], activation = 'relu'))
+model.add(Dropout(dropout_rate))
+model.add(Dense(nodes_layers[i][2], activation = 'relu'))
+model.add(Dropout(dropout_rate))
+model.add(Dense(1))
+```
+
+Once again, the `adam` optimizer is used with default settings, while the loss function is set to be the mean squared error. After we determine the R2 values for the iterations of each set of hyperparameters, we use `matplotlib` to display the results, along with the average R2 value.
+
+```python
+model.compile(optimizer = 'adam', loss = 'mean_squared_error')
+model.fit(x_train_scaled, y_train, epochs = 400, batch_size = 16, verbose = 0)
+
+predictions = model.predict(x_test_scaled)
+r2 = r2_score(y_test, predictions)
+R2_values[i].append(r2)
+```
+
+```python
+plt.plot(R2_values[i], marker = 'o', color = colors[i], label = 'R2')
+plt.axhline(np.nanmean(R2_values[i]), color = colors[i])
+```
+
+The results of this implementation of a neural network as a machine learning model for predicting player market values based on other characteristics is displayed as follows.
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_1.png" alt="sql injection query" width="800px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_1.png" alt="sql injection query" width="600px"/>
 </p>
 
 <p align="center">
-<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_2.png" alt="sql injection query" width="800px"/>
+<img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/images/neural_network_r2_2.png" alt="sql injection query" width="600px"/>
 </p>
 
+Typically, we find that while the accuracy (measured by R2 as goodness of fit) various from trial to trial, on average, with each set of hyperparameters, we find the R2 to be slightly less than 0.50. This indicates that our model accounts for slightly less than half the variation in a player's market value (measured as a deviation from the mean).
 
-STILL TO FINISH!!
-
+Overall, these results are promising (as they improve upon a linear regression), though further steps may be taken to reduce error and enhance results.
 
 #### Visualizations (Reports & Dashboards)
 
-Using a SQL library for R, alongside the front-end web application, a report/dashboard is built using visualization tools to provide meaningful insights into the data. This involves creating animated plots (bar charts) to showcase trends and patterns. The R script for this enhancement is [**`premier_league.R`**]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R"), and it's contents are reviewed as follows:
+Using a SQL library for R, alongside the front-end web application, a report/dashboard is built using visualization tools to provide meaningful insights into the data. This involves creating animated plots (bar charts) to showcase trends and patterns. The R script for this enhancement is [`premier_league.R`]("https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/premier_league.R"), and it's contents are reviewed as follows:
 
 The `tidyverse`, `gganimate`, `magick`, and `RMySQL` libraries are used to create animated plots, with proper formatting. These plots rank various attributes across seasons, with respect to the proposed questions. The database connection is relatively standard, as follows:
 
