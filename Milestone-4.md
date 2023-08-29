@@ -52,7 +52,7 @@ Include your reflections on the process of building a database with a goal of le
 
 ---
 
-To demonstrate successful database implementation, the following SQL queries are executed to answer the questions posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the approach, queries, and results, providing a description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/premier_league_query.sql), which may be loaded into MySQL Workbench.
+To demonstrate successful database implementation, the following SQL queries are executed to answer the questions posed in [Milestone 1](https://github.com/CarterKruse/CS61-Final-Project/wiki/Milestone-1). On this project site, we document the approach, queries, and results, providing a description of the findings. The SQL file (containing the queries) may be referenced using the following [link](https://github.com/CarterKruse/CS61-Final-Project/blob/main/sql/premier_league_query.sql), which may be loaded into MySQL Workbench.
 
 _The aim is to develop queries that demonstrate complexity and include thorough description. In this sense, the SQL script and associated documentation meets the specified requirements and the queries are correct and yield relevant results, without issues/errors. The sophistication and detail provided highlight a further level of complexity/understanding._
 
