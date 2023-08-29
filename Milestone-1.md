@@ -14,7 +14,7 @@ There are many resources for open source data sets - and a great one is [Kaggle]
 
 For those interested in system, network, and or security engineering, another option is to identify log files or other data sources that can be ingested into a database for error/anomaly detection and/or threat hunting.
 
-On this project site, see the following Kaggle [page](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that identifies the data set to use for the project. A link to a copy of the data set (as a CSV file) may be found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/final_premier_league_data.csv).
+On this project site, see the following Kaggle [page](https://www.kaggle.com/datasets/dortmund4436/premier-league-player-stats-from-2015-to-2018) that identifies the data set to use for the project. A link to a copy of the data set (as a CSV file) may be found [here](https://github.com/CarterKruse/CS61-Final-Project/blob/main/data/final_premier_league_data.csv).
 
 The data set is a CSV file of Premier League soccer player statistics recorded from the 2015-2016 to 2018-2019 season.
 
