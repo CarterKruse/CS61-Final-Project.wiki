@@ -333,7 +333,6 @@ While the questions and the results are provided in table format above, the foll
 
 <p align="center">
   <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_1.gif">
-  <img src="https://github.com/CarterKruse/CS61-Final-Project/blob/main/visualization/bar_animation_2_1.gif"/>
 </p>
 
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
