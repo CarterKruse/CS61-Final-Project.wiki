@@ -105,6 +105,8 @@ LIMIT 20;
 | Leroy Sané       | Manchester City    | 2018-2019  | 90000000     | 10    | 10      | 20    |
 | N'Golo Kanté     | Leicester City     | 2015-2016  | 88000000     | 1     | 4       | 5     |
 
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 ![](https://github.com/CarterKruse/CS61-Final-Project/bar_animation_1.gif)
 
 2) Which players had the highest "on target" percentage, and which had the highest "scoring" percentage?
